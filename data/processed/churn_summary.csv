@@ -1,0 +1,601 @@
+churn_event_id,account_id,account_name,churn_date,churn_month,reason_code,churned_mrr,churned_arr,refund_amount_usd,is_reactivation,preceding_upgrade_flag,preceding_downgrade_flag,industry,sub_plan_tier,country,referral_source,feedback_text
+C-a77075,A-32728c,Company_54,2023-01-25,2023-01,pricing,380.0,4560.0,0.0,False,True,False,DevTools,Basic,US,event,switched to competitor
+C-049f10,A-271f46,Company_84,2023-03-04,2023-03,support,0.0,0.0,0.0,False,False,False,DevTools,,US,event,
+C-a72f7f,A-158f4e,Company_180,2023-03-05,2023-03,budget,1159.0,13908.0,0.0,False,False,False,FinTech,Basic,IN,other,switched to competitor
+C-4dc992,A-39b19f,Company_176,2023-03-11,2023-03,unknown,8159.0,97908.0,0.0,False,False,False,FinTech,Enterprise,US,partner,
+C-ced436,A-7f4db3,Company_441,2023-03-21,2023-03,support,4776.0,57312.0,0.0,False,True,False,FinTech,Enterprise,US,other,missing features
+C-2f95dd,A-f19409,Company_105,2023-03-26,2023-03,competitor,4577.0,54924.0,0.0,False,False,True,DevTools,Enterprise,US,other,switched to competitor
+C-0c829f,A-c7ffc2,Company_392,2023-04-15,2023-04,budget,0.0,0.0,0.0,False,False,False,Cybersecurity,,US,partner,too expensive
+C-1e4b49,A-e5d6ab,Company_7,2023-04-24,2023-04,features,665.0,7980.0,0.0,False,False,False,EdTech,Basic,US,partner,switched to competitor
+C-992f28,A-f44180,Company_376,2023-04-29,2023-04,competitor,1791.0,21492.0,38.15,False,False,False,Cybersecurity,Enterprise,UK,event,too expensive
+C-05224a,A-f17767,Company_123,2023-05-03,2023-05,pricing,539.0,6468.0,0.0,False,True,False,DevTools,Pro,US,event,
+C-75e17f,A-ed510f,Company_361,2023-05-05,2023-05,budget,798.0,9576.0,0.0,False,False,False,Cybersecurity,Basic,IN,partner,too expensive
+C-71ff03,A-f19409,Company_105,2023-05-25,2023-05,features,4577.0,54924.0,0.0,False,False,True,DevTools,Enterprise,US,other,too expensive
+C-07f6e3,A-e888d1,Company_102,2023-06-06,2023-06,budget,3184.0,38208.0,0.0,False,False,False,Cybersecurity,Enterprise,US,other,too expensive
+C-ae15f4,A-3793ee,Company_332,2023-06-16,2023-06,unknown,2401.0,28812.0,0.0,False,False,False,Cybersecurity,Pro,CA,organic,
+C-466a70,A-ee42db,Company_77,2023-06-23,2023-06,pricing,0.0,0.0,0.0,False,True,False,EdTech,,DE,ads,too expensive
+C-2d03fc,A-e43bf7,Company_215,2023-06-24,2023-06,pricing,0.0,0.0,0.0,False,False,False,Cybersecurity,,AU,other,missing features
+C-5899b9,A-484819,Company_109,2023-06-29,2023-06,support,5174.0,62088.0,0.0,False,True,False,HealthTech,Enterprise,US,organic,
+C-ad7ea3,A-8145a0,Company_33,2023-07-12,2023-07,features,4975.0,59700.0,0.0,False,False,False,Cybersecurity,Enterprise,AU,partner,missing features
+C-2f61e8,A-ad3abd,Company_410,2023-07-12,2023-07,competitor,836.0,10032.0,0.0,False,False,False,FinTech,Basic,US,event,
+C-875dc5,A-b9f5b1,Company_494,2023-07-21,2023-07,features,0.0,0.0,0.0,False,False,False,Cybersecurity,,US,other,switched to competitor
+C-488b42,A-1b707d,Company_56,2023-07-21,2023-07,competitor,152.0,1824.0,0.0,True,False,False,Cybersecurity,Basic,US,organic,missing features
+C-449318,A-5a184f,Company_124,2023-07-23,2023-07,features,684.0,8208.0,0.0,False,False,False,DevTools,Basic,DE,other,too expensive
+C-bc6f48,A-eafc6e,Company_149,2023-07-31,2023-07,pricing,0.0,0.0,0.0,False,False,False,DevTools,,US,partner,
+C-da7b0d,A-2ebb4b,Company_334,2023-08-04,2023-08,pricing,2009.0,24108.0,0.0,False,False,False,HealthTech,Pro,US,ads,missing features
+C-901c1a,A-425e76,Company_110,2023-08-10,2023-08,competitor,6368.0,76416.0,0.0,False,False,False,DevTools,Enterprise,UK,other,too expensive
+C-d3449f,A-2bc93d,Company_43,2023-08-10,2023-08,pricing,266.0,3192.0,0.0,False,False,False,HealthTech,Basic,US,event,missing features
+C-06b32c,A-2ebb4b,Company_334,2023-08-19,2023-08,pricing,2009.0,24108.0,0.0,False,False,False,HealthTech,Pro,US,ads,missing features
+C-f72425,A-32fb14,Company_25,2023-08-19,2023-08,budget,893.0,10716.0,0.0,False,False,False,DevTools,Basic,US,event,switched to competitor
+C-3b6b00,A-9289f6,Company_104,2023-08-24,2023-08,support,228.0,2736.0,17.93,False,False,False,EdTech,Basic,US,event,too expensive
+C-db2e8d,A-b7724f,Company_320,2023-08-25,2023-08,unknown,190.0,2280.0,52.88,False,False,False,HealthTech,Basic,UK,organic,missing features
+C-f24343,A-425e76,Company_110,2023-09-03,2023-09,budget,6368.0,76416.0,0.0,True,False,False,DevTools,Enterprise,UK,other,missing features
+C-3e764b,A-d792a6,Company_486,2023-09-11,2023-09,competitor,95.0,1140.0,0.0,False,False,False,DevTools,Basic,US,organic,too expensive
+C-d0f6d8,A-6e7827,Company_372,2023-09-19,2023-09,support,2450.0,29400.0,0.0,False,False,False,DevTools,Pro,US,other,switched to competitor
+C-c1bc7e,A-993085,Company_258,2023-09-20,2023-09,features,8358.0,100296.0,0.0,False,False,False,HealthTech,Enterprise,US,ads,
+C-6a6ed3,A-c1dfe1,Company_53,2023-09-21,2023-09,pricing,494.0,5928.0,0.0,False,True,False,DevTools,Basic,DE,ads,missing features
+C-76793b,A-e888d1,Company_102,2023-09-24,2023-09,support,3184.0,38208.0,0.0,False,False,False,Cybersecurity,Enterprise,US,other,missing features
+C-d28d0e,A-1e1b80,Company_416,2023-10-04,2023-10,competitor,0.0,0.0,0.0,False,False,False,FinTech,,CA,other,missing features
+C-a77cbf,A-bad8c1,Company_34,2023-10-04,2023-10,unknown,0.0,0.0,0.0,True,False,False,FinTech,,AU,organic,too expensive
+C-e73b7f,A-e1462e,Company_217,2023-10-05,2023-10,support,0.0,0.0,0.0,True,False,False,FinTech,,UK,partner,too expensive
+C-462222,A-ae052e,Company_132,2023-10-07,2023-10,support,1960.0,23520.0,0.0,False,False,False,FinTech,Pro,CA,other,too expensive
+C-a6aa23,A-ee42db,Company_77,2023-10-13,2023-10,support,0.0,0.0,0.0,False,False,True,EdTech,,DE,ads,missing features
+C-e601dc,A-aa9511,Company_203,2023-10-17,2023-10,competitor,4975.0,59700.0,0.0,False,False,False,DevTools,Enterprise,US,other,
+C-d3e2ab,A-f1f639,Company_296,2023-10-18,2023-10,competitor,0.0,0.0,0.0,True,False,False,EdTech,,US,ads,missing features
+C-c4e7a7,A-80eeb6,Company_402,2023-10-19,2023-10,features,4378.0,52536.0,0.0,False,False,False,Cybersecurity,Enterprise,UK,organic,missing features
+C-178070,A-337bc1,Company_424,2023-10-21,2023-10,support,0.0,0.0,0.0,False,False,False,Cybersecurity,,US,organic,too expensive
+C-481838,A-af0cd2,Company_204,2023-10-26,2023-10,unknown,931.0,11172.0,0.0,False,False,True,Cybersecurity,Pro,IN,other,switched to competitor
+C-accb39,A-1e50e0,Company_415,2023-11-01,2023-11,budget,0.0,0.0,54.94,False,False,False,Cybersecurity,,DE,other,switched to competitor
+C-b6549a,A-151c9a,Company_260,2023-11-04,2023-11,support,0.0,0.0,35.6,False,False,False,FinTech,,US,ads,missing features
+C-6ac144,A-6f50ae,Company_466,2023-11-06,2023-11,unknown,0.0,0.0,0.0,False,False,False,FinTech,,US,partner,missing features
+C-3c8ea9,A-7641d3,Company_429,2023-11-10,2023-11,support,0.0,0.0,35.05,False,True,False,EdTech,,US,partner,missing features
+C-2d0569,A-c7ffc2,Company_392,2023-11-11,2023-11,features,0.0,0.0,174.92,False,False,False,Cybersecurity,,US,partner,missing features
+C-c93006,A-4e0e85,Company_409,2023-11-16,2023-11,competitor,0.0,0.0,0.0,False,False,True,DevTools,,US,organic,too expensive
+C-2698c2,A-9208f0,Company_79,2023-11-18,2023-11,features,98.0,1176.0,0.0,False,False,False,EdTech,Pro,US,organic,switched to competitor
+C-4d517f,A-13466a,Company_196,2023-11-18,2023-11,support,796.0,9552.0,0.0,False,False,False,DevTools,Enterprise,AU,event,switched to competitor
+C-aad0f7,A-0dbdc6,Company_366,2023-11-26,2023-11,support,0.0,0.0,0.0,False,False,True,Cybersecurity,,DE,other,missing features
+C-e42d29,A-a865bd,Company_297,2023-11-26,2023-11,unknown,0.0,0.0,0.0,False,False,False,Cybersecurity,,US,organic,missing features
+C-cb924b,A-089363,Company_387,2023-11-27,2023-11,pricing,5174.0,62088.0,0.0,False,False,False,FinTech,Enterprise,AU,event,switched to competitor
+C-e582ea,A-180abf,Company_122,2023-12-04,2023-12,support,12736.0,152832.0,0.0,False,False,False,DevTools,Enterprise,US,event,
+C-b38b8a,A-cdf020,Company_345,2023-12-08,2023-12,budget,4577.0,54924.0,105.26,False,False,False,DevTools,Enterprise,AU,organic,too expensive
+C-9776b7,A-40a557,Company_86,2023-12-08,2023-12,budget,3184.0,38208.0,0.0,False,False,False,Cybersecurity,Enterprise,AU,partner,switched to competitor
+C-88877a,A-313be3,Company_136,2023-12-09,2023-12,competitor,0.0,0.0,0.0,False,True,False,EdTech,,US,partner,
+C-76d762,A-51ec1b,Company_247,2023-12-09,2023-12,unknown,1127.0,13524.0,0.0,True,True,False,DevTools,Pro,US,ads,too expensive
+C-4c2a9f,A-ff3c73,Company_244,2023-12-09,2023-12,competitor,0.0,0.0,0.0,False,True,False,HealthTech,,AU,other,missing features
+C-5cfad3,A-bece89,Company_128,2023-12-16,2023-12,budget,0.0,0.0,56.15,False,False,False,Cybersecurity,,IN,event,missing features
+C-5f93ed,A-337bc1,Company_424,2023-12-16,2023-12,unknown,0.0,0.0,0.0,False,False,False,Cybersecurity,,US,organic,missing features
+C-234aa7,A-832ec2,Company_19,2023-12-19,2023-12,unknown,0.0,0.0,0.0,False,False,False,FinTech,,UK,event,too expensive
+C-1f5828,A-2edab2,Company_301,2023-12-21,2023-12,unknown,833.0,9996.0,168.73,False,False,False,HealthTech,Pro,US,event,switched to competitor
+C-8cce4c,A-fa3095,Company_174,2023-12-23,2023-12,support,0.0,0.0,0.0,False,False,False,FinTech,,US,ads,missing features
+C-75ddda,A-425e76,Company_110,2023-12-25,2023-12,competitor,6368.0,76416.0,0.0,False,False,False,DevTools,Enterprise,UK,other,too expensive
+C-d39666,A-3b37d9,Company_384,2023-12-26,2023-12,budget,4577.0,54924.0,0.0,False,False,False,FinTech,Enterprise,US,event,
+C-8e5c25,A-9b9fe9,Company_71,2023-12-27,2023-12,features,245.0,2940.0,27.92,False,False,False,EdTech,Pro,AU,other,too expensive
+C-7cace4,A-484819,Company_109,2023-12-29,2023-12,support,5174.0,62088.0,0.0,False,False,False,HealthTech,Enterprise,US,organic,
+C-b3431e,A-e3bd71,Company_347,2023-12-30,2023-12,support,6169.0,74028.0,0.0,False,False,True,Cybersecurity,Enterprise,US,partner,switched to competitor
+C-9d8799,A-dfbd31,Company_190,2024-01-01,2024-01,features,0.0,0.0,0.0,False,True,False,DevTools,,UK,partner,too expensive
+C-84f039,A-b7724f,Company_320,2024-01-01,2024-01,support,190.0,2280.0,78.25,False,True,False,HealthTech,Basic,UK,organic,missing features
+C-0b2d8c,A-1b9609,Company_5,2024-01-02,2024-01,unknown,196.0,2352.0,0.0,False,False,False,EdTech,Pro,IN,ads,switched to competitor
+C-5689de,A-00bed1,Company_306,2024-01-03,2024-01,unknown,0.0,0.0,21.17,False,False,False,Cybersecurity,,US,ads,
+C-770066,A-84ebe4,Company_68,2024-01-05,2024-01,budget,342.0,4104.0,0.0,False,False,False,FinTech,Basic,US,ads,switched to competitor
+C-efe5bb,A-7988d1,Company_90,2024-01-06,2024-01,budget,627.0,7524.0,0.0,False,False,False,Cybersecurity,Basic,US,other,too expensive
+C-9f95d3,A-157070,Company_85,2024-01-06,2024-01,features,722.0,8664.0,0.0,False,False,False,FinTech,Basic,US,ads,too expensive
+C-864f6f,A-e19ff6,Company_411,2024-01-08,2024-01,pricing,0.0,0.0,0.0,False,False,True,Cybersecurity,,UK,partner,switched to competitor
+C-6736e4,A-3be56b,Company_200,2024-01-10,2024-01,competitor,1715.0,20580.0,0.0,False,True,False,HealthTech,Pro,IN,event,
+C-47cdaa,A-9affe6,Company_401,2024-01-12,2024-01,features,361.0,4332.0,83.06,False,False,False,Cybersecurity,Basic,US,other,missing features
+C-307676,A-05f0e5,Company_40,2024-01-14,2024-01,unknown,0.0,0.0,0.0,False,True,False,FinTech,,US,partner,missing features
+C-26576c,A-dbc825,Company_252,2024-01-14,2024-01,features,10945.0,131340.0,0.0,False,False,False,EdTech,Enterprise,FR,partner,too expensive
+C-54ce4f,A-6dee43,Company_478,2024-01-14,2024-01,pricing,2695.0,32340.0,143.8,False,False,False,FinTech,Pro,UK,other,switched to competitor
+C-d08588,A-e51ec7,Company_113,2024-01-15,2024-01,budget,0.0,0.0,0.0,False,False,False,FinTech,,CA,partner,too expensive
+C-035985,A-6da850,Company_293,2024-01-15,2024-01,pricing,114.0,1368.0,0.0,False,False,False,FinTech,Basic,IN,organic,too expensive
+C-38b77f,A-a8d89d,Company_326,2024-01-18,2024-01,features,0.0,0.0,0.0,False,False,False,EdTech,,US,ads,switched to competitor
+C-2bf465,A-84ebe4,Company_68,2024-01-20,2024-01,support,342.0,4104.0,0.0,False,False,False,FinTech,Basic,US,ads,missing features
+C-70ab02,A-3b5cd1,Company_49,2024-01-21,2024-01,pricing,0.0,0.0,0.0,False,True,False,FinTech,,US,event,missing features
+C-576ecc,A-993085,Company_258,2024-01-21,2024-01,features,8358.0,100296.0,0.0,False,False,False,HealthTech,Enterprise,US,ads,
+C-8843d4,A-e51ec7,Company_113,2024-01-29,2024-01,support,0.0,0.0,0.0,False,False,False,FinTech,,CA,partner,missing features
+C-42ca6e,A-1b9609,Company_5,2024-02-02,2024-02,pricing,196.0,2352.0,0.0,False,True,False,EdTech,Pro,IN,ads,too expensive
+C-7e7822,A-dbc825,Company_252,2024-02-03,2024-02,budget,10945.0,131340.0,0.0,False,False,False,EdTech,Enterprise,FR,partner,
+C-bc2761,A-68f37c,Company_202,2024-02-08,2024-02,competitor,796.0,9552.0,0.0,False,False,False,HealthTech,Enterprise,US,ads,too expensive
+C-5f203c,A-80eeb6,Company_402,2024-02-09,2024-02,budget,4378.0,52536.0,0.0,False,False,False,Cybersecurity,Enterprise,UK,organic,too expensive
+C-f518d9,A-6e08f3,Company_220,2024-02-10,2024-02,competitor,0.0,0.0,0.0,True,False,False,Cybersecurity,,US,event,
+C-354790,A-37f969,Company_150,2024-02-12,2024-02,pricing,0.0,0.0,0.0,False,False,False,HealthTech,,IN,partner,missing features
+C-0ec68d,A-e83938,Company_111,2024-02-19,2024-02,features,0.0,0.0,0.0,False,False,False,DevTools,,UK,other,too expensive
+C-9775db,A-331424,Company_246,2024-02-21,2024-02,competitor,209.0,2508.0,0.0,False,False,False,DevTools,Basic,US,organic,switched to competitor
+C-474d36,A-6f50ae,Company_466,2024-02-26,2024-02,features,0.0,0.0,0.0,True,False,False,FinTech,,US,partner,
+C-1727c8,A-65aeb5,Company_120,2024-02-27,2024-02,pricing,171.0,2052.0,0.0,False,False,False,DevTools,Basic,US,partner,
+C-2c86b1,A-afa505,Company_157,2024-03-02,2024-03,support,3430.0,41160.0,0.0,False,True,False,DevTools,Pro,US,partner,missing features
+C-46580a,A-81edc3,Company_236,2024-03-03,2024-03,unknown,0.0,0.0,0.0,False,False,False,Cybersecurity,,IN,ads,missing features
+C-a8ac26,A-b20d99,Company_29,2024-03-04,2024-03,features,0.0,0.0,0.0,False,False,False,HealthTech,,IN,other,missing features
+C-d4c4c6,A-09540c,Company_239,2024-03-05,2024-03,unknown,1273.0,15276.0,71.44,False,False,False,Cybersecurity,Basic,CA,event,
+C-17377e,A-ee42db,Company_77,2024-03-07,2024-03,pricing,0.0,0.0,0.0,False,False,False,EdTech,,DE,ads,missing features
+C-f17b79,A-65c341,Company_308,2024-03-07,2024-03,support,1911.0,22932.0,0.0,False,False,False,FinTech,Pro,US,ads,too expensive
+C-2b7d9b,A-180abf,Company_122,2024-03-09,2024-03,support,12736.0,152832.0,0.0,False,False,True,DevTools,Enterprise,US,event,
+C-b60cf0,A-a6d261,Company_303,2024-03-10,2024-03,unknown,20497.0,245964.0,99.94,False,True,False,FinTech,Enterprise,CA,other,missing features
+C-4c523f,A-05d3b3,Company_213,2024-03-12,2024-03,unknown,456.0,5472.0,0.0,False,False,False,DevTools,Basic,AU,ads,switched to competitor
+C-0e273d,A-4e0e85,Company_409,2024-03-14,2024-03,pricing,0.0,0.0,0.0,False,False,False,DevTools,,US,organic,
+C-b411ad,A-ba6516,Company_154,2024-03-17,2024-03,budget,0.0,0.0,0.0,False,False,False,FinTech,,US,ads,
+C-8eda06,A-a865bd,Company_297,2024-03-18,2024-03,unknown,0.0,0.0,0.0,False,False,False,Cybersecurity,,US,organic,
+C-8bf15d,A-20736a,Company_271,2024-03-19,2024-03,competitor,0.0,0.0,64.98,False,False,False,EdTech,,IN,organic,too expensive
+C-a26ce8,A-5a184f,Company_124,2024-03-19,2024-03,support,684.0,8208.0,0.0,False,False,True,DevTools,Basic,DE,other,missing features
+C-056c32,A-1e6fc3,Company_434,2024-03-20,2024-03,pricing,0.0,0.0,0.0,False,False,False,EdTech,,FR,other,switched to competitor
+C-fa1c87,A-342303,Company_294,2024-03-20,2024-03,features,0.0,0.0,0.0,False,False,False,EdTech,,US,other,switched to competitor
+C-61ced5,A-acb7f7,Company_330,2024-03-21,2024-03,competitor,0.0,0.0,0.0,False,True,False,EdTech,,US,ads,missing features
+C-cfa54b,A-eb7c38,Company_47,2024-03-22,2024-03,budget,2985.0,35820.0,6.26,False,False,True,DevTools,Enterprise,AU,organic,
+C-13ca3a,A-313be3,Company_136,2024-03-23,2024-03,features,0.0,0.0,43.03,False,False,False,EdTech,,US,partner,too expensive
+C-2447b3,A-c45b23,Company_75,2024-03-24,2024-03,support,5174.0,62088.0,0.0,True,False,False,FinTech,Enterprise,UK,partner,missing features
+C-a54597,A-9f9299,Company_133,2024-03-24,2024-03,features,1372.0,16464.0,0.0,False,False,False,FinTech,Pro,US,organic,missing features
+C-f918d7,A-202b67,Company_305,2024-03-30,2024-03,features,2189.0,26268.0,69.59,False,False,False,HealthTech,Enterprise,US,organic,
+C-6c63bc,A-2e3bad,Company_108,2024-03-30,2024-03,features,1159.0,13908.0,0.0,False,False,False,FinTech,Basic,CA,other,missing features
+C-62daa0,A-b2225d,Company_50,2024-03-31,2024-03,pricing,0.0,0.0,0.0,False,False,False,FinTech,,US,ads,too expensive
+C-22b92e,A-32fb14,Company_25,2024-04-03,2024-04,features,893.0,10716.0,0.0,False,False,False,DevTools,Basic,US,event,too expensive
+C-31a49a,A-9123ac,Company_219,2024-04-05,2024-04,support,0.0,0.0,0.0,True,True,False,Cybersecurity,,DE,organic,too expensive
+C-7690f5,A-4c56c9,Company_449,2024-04-05,2024-04,budget,3582.0,42984.0,44.23,False,True,False,FinTech,Enterprise,US,partner,missing features
+C-ea6df1,A-e51ec7,Company_113,2024-04-07,2024-04,budget,0.0,0.0,0.0,False,False,False,FinTech,,CA,partner,switched to competitor
+C-a24d30,A-f1f639,Company_296,2024-04-07,2024-04,budget,0.0,0.0,0.0,False,False,False,EdTech,,US,ads,
+C-f46a9e,A-6e7827,Company_372,2024-04-09,2024-04,features,2450.0,29400.0,0.0,False,False,False,DevTools,Pro,US,other,missing features
+C-df72bb,A-dcc2f0,Company_309,2024-04-10,2024-04,features,735.0,8820.0,0.0,False,True,False,FinTech,Pro,UK,organic,
+C-0a0bf7,A-d49cc5,Company_275,2024-04-12,2024-04,competitor,0.0,0.0,0.0,False,False,False,Cybersecurity,,FR,event,missing features
+C-a9e0c4,A-94d3da,Company_61,2024-04-12,2024-04,competitor,2009.0,24108.0,0.0,False,False,False,HealthTech,Pro,US,other,switched to competitor
+C-c8f7b4,A-0dbdc6,Company_366,2024-04-14,2024-04,pricing,0.0,0.0,175.02,False,False,False,Cybersecurity,,DE,other,too expensive
+C-ed73ea,A-5a3eb9,Company_283,2024-04-14,2024-04,features,882.0,10584.0,0.0,False,True,False,DevTools,Pro,CA,other,
+C-fe7ee4,A-b44e3e,Company_383,2024-04-14,2024-04,unknown,7960.0,95520.0,0.0,False,False,False,Cybersecurity,Enterprise,UK,ads,switched to competitor
+C-86f8a6,A-ccc747,Company_339,2024-04-15,2024-04,budget,1127.0,13524.0,0.0,False,False,False,HealthTech,Pro,FR,event,switched to competitor
+C-94eebe,A-9779ad,Company_171,2024-04-17,2024-04,unknown,0.0,0.0,0.0,False,True,False,Cybersecurity,,AU,event,switched to competitor
+C-626a5c,A-e19ff6,Company_411,2024-04-18,2024-04,unknown,0.0,0.0,0.0,False,False,False,Cybersecurity,,UK,partner,missing features
+C-57a768,A-702032,Company_186,2024-04-18,2024-04,features,1372.0,16464.0,10.5,False,False,False,HealthTech,Pro,US,ads,switched to competitor
+C-7cd070,A-13466a,Company_196,2024-04-18,2024-04,pricing,796.0,9552.0,6.51,True,False,True,DevTools,Enterprise,AU,event,switched to competitor
+C-3bac11,A-f5641b,Company_382,2024-04-20,2024-04,pricing,6169.0,74028.0,0.0,False,False,False,EdTech,Enterprise,US,other,too expensive
+C-8d2bf5,A-b9eed8,Company_189,2024-04-23,2024-04,pricing,0.0,0.0,0.0,True,True,False,Cybersecurity,,US,organic,switched to competitor
+C-e11abb,A-cc102e,Company_443,2024-04-25,2024-04,unknown,2058.0,24696.0,50.06,False,False,False,HealthTech,Pro,US,partner,switched to competitor
+C-c179a3,A-e7beab,Company_458,2024-04-25,2024-04,features,245.0,2940.0,0.0,False,False,True,EdTech,Pro,DE,organic,missing features
+C-1f9cf2,A-1e50e0,Company_415,2024-04-26,2024-04,pricing,0.0,0.0,0.0,False,False,False,Cybersecurity,,DE,other,switched to competitor
+C-f51f1d,A-32fb14,Company_25,2024-04-28,2024-04,competitor,893.0,10716.0,0.0,False,False,False,DevTools,Basic,US,event,too expensive
+C-947b6b,A-5a3eb9,Company_283,2024-04-28,2024-04,pricing,882.0,10584.0,0.0,False,False,False,DevTools,Pro,CA,other,missing features
+C-c66a6c,A-02cd81,Company_76,2024-04-30,2024-04,pricing,2156.0,25872.0,0.0,False,False,False,HealthTech,Pro,IN,other,
+C-bb53cb,A-94f8c9,Company_51,2024-05-02,2024-05,budget,0.0,0.0,0.0,False,False,False,HealthTech,,US,other,
+C-c6a403,A-684255,Company_20,2024-05-04,2024-05,budget,980.0,11760.0,0.0,True,False,False,FinTech,Pro,US,ads,missing features
+C-e41103,A-180abf,Company_122,2024-05-04,2024-05,competitor,12736.0,152832.0,0.0,False,False,False,DevTools,Enterprise,US,event,
+C-2d659a,A-72799b,Company_394,2024-05-05,2024-05,pricing,380.0,4560.0,0.0,False,True,False,DevTools,Basic,FR,event,switched to competitor
+C-0af764,A-ccabf0,Company_471,2024-05-05,2024-05,competitor,98.0,1176.0,0.0,False,True,False,HealthTech,Pro,IN,organic,too expensive
+C-fa6149,A-3d957b,Company_311,2024-05-05,2024-05,budget,2786.0,33432.0,0.0,False,False,False,HealthTech,Enterprise,UK,other,too expensive
+C-5d9db3,A-39868b,Company_422,2024-05-06,2024-05,unknown,0.0,0.0,0.0,False,False,False,FinTech,,AU,partner,
+C-e91da6,A-2d4502,Company_45,2024-05-07,2024-05,pricing,0.0,0.0,0.0,False,True,False,FinTech,,IN,event,
+C-6a6704,A-180abf,Company_122,2024-05-08,2024-05,support,12736.0,152832.0,0.0,False,False,False,DevTools,Enterprise,US,event,switched to competitor
+C-681c7b,A-ff3c73,Company_244,2024-05-09,2024-05,competitor,0.0,0.0,2.42,False,False,False,HealthTech,,AU,other,missing features
+C-22f536,A-e5d6ab,Company_7,2024-05-11,2024-05,competitor,665.0,7980.0,0.0,False,True,False,EdTech,Basic,US,partner,
+C-742a59,A-812c5b,Company_395,2024-05-11,2024-05,support,0.0,0.0,11.83,False,False,False,DevTools,,CA,organic,missing features
+C-f1773a,A-68f37c,Company_202,2024-05-15,2024-05,support,796.0,9552.0,0.0,False,True,False,HealthTech,Enterprise,US,ads,switched to competitor
+C-16ddba,A-b2225d,Company_50,2024-05-16,2024-05,support,0.0,0.0,0.0,False,True,False,FinTech,,US,ads,switched to competitor
+C-155feb,A-82861f,Company_350,2024-05-17,2024-05,support,2009.0,24108.0,0.0,False,False,False,DevTools,Pro,UK,organic,
+C-8ae2f5,A-f25509,Company_92,2024-05-17,2024-05,features,0.0,0.0,0.0,True,False,False,EdTech,,US,other,
+C-a1253e,A-462d45,Company_13,2024-05-17,2024-05,competitor,2989.0,35868.0,0.0,False,False,False,Cybersecurity,Pro,US,partner,missing features
+C-965d90,A-df10db,Company_143,2024-05-19,2024-05,competitor,266.0,3192.0,0.0,False,False,False,DevTools,Basic,US,other,missing features
+C-4691eb,A-7c83a1,Company_447,2024-05-19,2024-05,unknown,228.0,2736.0,0.0,False,True,False,Cybersecurity,Basic,US,partner,
+C-b7e6ac,A-9208f0,Company_79,2024-05-24,2024-05,budget,98.0,1176.0,66.37,False,False,False,EdTech,Pro,US,organic,too expensive
+C-917c1d,A-39868b,Company_422,2024-05-24,2024-05,budget,0.0,0.0,0.0,True,True,False,FinTech,,AU,partner,too expensive
+C-5e0998,A-faa28c,Company_91,2024-05-24,2024-05,features,9552.0,114624.0,0.0,False,False,False,HealthTech,Enterprise,US,organic,missing features
+C-cfb464,A-eb2fdc,Company_216,2024-05-26,2024-05,competitor,1617.0,19404.0,0.0,False,False,False,DevTools,Pro,AU,organic,missing features
+C-3b4085,A-4f18f0,Company_145,2024-05-27,2024-05,features,475.0,5700.0,0.0,False,True,False,DevTools,Basic,CA,other,
+C-7007f0,A-67be94,Company_276,2024-05-28,2024-05,support,7363.0,88356.0,74.55,False,False,False,EdTech,Enterprise,US,organic,missing features
+C-a529cf,A-bb3bd4,Company_340,2024-05-30,2024-05,pricing,0.0,0.0,0.0,False,True,False,HealthTech,,US,ads,missing features
+C-a65f7c,A-098560,Company_349,2024-05-30,2024-05,support,551.0,6612.0,34.35,False,False,False,DevTools,Basic,UK,ads,too expensive
+C-cd8fba,A-b7ef83,Company_474,2024-06-01,2024-06,unknown,8955.0,107460.0,0.0,True,False,False,Cybersecurity,Enterprise,UK,partner,too expensive
+C-27e9c1,A-c16b88,Company_431,2024-06-01,2024-06,competitor,0.0,0.0,0.0,False,True,False,HealthTech,,US,event,switched to competitor
+C-aee993,A-1d5444,Company_427,2024-06-01,2024-06,support,0.0,0.0,0.0,False,False,False,Cybersecurity,,US,partner,too expensive
+C-859615,A-8e47ca,Company_191,2024-06-01,2024-06,competitor,4975.0,59700.0,0.0,False,False,False,HealthTech,Enterprise,US,organic,missing features
+C-eaa652,A-1619f8,Company_183,2024-06-03,2024-06,competitor,0.0,0.0,0.0,False,True,False,DevTools,,US,organic,missing features
+C-c5b2e8,A-c608c8,Company_199,2024-06-04,2024-06,support,2189.0,26268.0,0.0,False,False,False,DevTools,Enterprise,DE,ads,too expensive
+C-577ffa,A-10b8f2,Company_151,2024-06-04,2024-06,support,0.0,0.0,0.0,False,True,False,HealthTech,,DE,organic,too expensive
+C-a8e84b,A-c1dfe1,Company_53,2024-06-06,2024-06,features,494.0,5928.0,0.0,False,False,False,DevTools,Basic,DE,ads,missing features
+C-551bc8,A-87aa7b,Company_433,2024-06-07,2024-06,budget,0.0,0.0,0.0,False,False,False,HealthTech,,US,organic,
+C-18b303,A-7641d3,Company_429,2024-06-07,2024-06,unknown,0.0,0.0,96.35,False,False,False,EdTech,,US,partner,missing features
+C-a1d45c,A-c222ab,Company_206,2024-06-10,2024-06,features,608.0,7296.0,27.62,False,True,False,Cybersecurity,Basic,US,other,missing features
+C-9b229e,A-249769,Company_214,2024-06-12,2024-06,pricing,0.0,0.0,0.0,True,False,False,Cybersecurity,,US,event,too expensive
+C-ed4dcb,A-5a3eb9,Company_283,2024-06-12,2024-06,competitor,882.0,10584.0,58.37,False,False,False,DevTools,Pro,CA,other,missing features
+C-2dbe71,A-c222ab,Company_206,2024-06-14,2024-06,budget,608.0,7296.0,4.52,False,False,False,Cybersecurity,Basic,US,other,too expensive
+C-b56a35,A-702032,Company_186,2024-06-14,2024-06,competitor,1372.0,16464.0,0.0,False,False,False,HealthTech,Pro,US,ads,switched to competitor
+C-4cdb6f,A-f25509,Company_92,2024-06-15,2024-06,pricing,0.0,0.0,0.0,False,False,False,EdTech,,US,other,missing features
+C-b6b828,A-69fad4,Company_103,2024-06-17,2024-06,support,4378.0,52536.0,0.0,False,False,False,FinTech,Enterprise,UK,ads,
+C-3f2f59,A-a8b49c,Company_72,2024-06-17,2024-06,features,0.0,0.0,0.0,False,False,False,Cybersecurity,,UK,partner,missing features
+C-9d9bff,A-f5641b,Company_382,2024-06-17,2024-06,features,6169.0,74028.0,0.0,False,False,False,EdTech,Enterprise,US,other,too expensive
+C-1172fe,A-4a267b,Company_451,2024-06-17,2024-06,support,2254.0,27048.0,64.54,False,False,False,FinTech,Pro,US,other,missing features
+C-2a64c7,A-029f69,Company_129,2024-06-17,2024-06,budget,285.0,3420.0,0.0,False,False,False,Cybersecurity,Basic,CA,event,
+C-fafb31,A-5a92e7,Company_413,2024-06-18,2024-06,features,209.0,2508.0,0.0,False,True,False,HealthTech,Basic,US,ads,missing features
+C-27770c,A-7988d1,Company_90,2024-06-19,2024-06,competitor,627.0,7524.0,16.89,False,False,False,Cybersecurity,Basic,US,other,too expensive
+C-d20b00,A-4ef964,Company_262,2024-06-19,2024-06,budget,722.0,8664.0,0.0,False,True,False,HealthTech,Basic,US,organic,too expensive
+C-d9410c,A-87aa7b,Company_433,2024-06-19,2024-06,pricing,0.0,0.0,136.0,False,False,True,HealthTech,,US,organic,missing features
+C-8203f3,A-3be56b,Company_200,2024-06-20,2024-06,pricing,1715.0,20580.0,0.0,False,False,False,HealthTech,Pro,IN,event,switched to competitor
+C-458075,A-4437e4,Company_192,2024-06-21,2024-06,features,0.0,0.0,0.0,False,False,False,Cybersecurity,,US,event,too expensive
+C-d05e42,A-32728c,Company_54,2024-06-22,2024-06,support,380.0,4560.0,0.0,False,False,False,DevTools,Basic,US,event,
+C-86a446,A-ccb686,Company_491,2024-06-22,2024-06,budget,190.0,2280.0,0.0,False,True,False,DevTools,Basic,US,other,
+C-7d6220,A-2edab2,Company_301,2024-06-23,2024-06,features,833.0,9996.0,0.0,False,False,False,HealthTech,Pro,US,event,too expensive
+C-fb91f8,A-96bbc6,Company_342,2024-06-24,2024-06,competitor,0.0,0.0,0.0,True,True,False,Cybersecurity,,US,organic,
+C-75abb3,A-ac9111,Company_487,2024-06-25,2024-06,budget,399.0,4788.0,0.0,False,True,False,HealthTech,Basic,US,event,missing features
+C-5a81e7,A-37f969,Company_150,2024-06-25,2024-06,support,0.0,0.0,96.45,False,True,False,HealthTech,,IN,partner,
+C-721738,A-d42431,Company_378,2024-06-26,2024-06,pricing,418.0,5016.0,0.0,False,False,False,FinTech,Basic,FR,ads,missing features
+C-043665,A-b2225d,Company_50,2024-06-27,2024-06,budget,0.0,0.0,0.0,True,False,False,FinTech,,US,ads,
+C-3bf203,A-e19ff6,Company_411,2024-06-27,2024-06,competitor,0.0,0.0,0.0,False,False,False,Cybersecurity,,UK,partner,switched to competitor
+C-0d5e99,A-68f37c,Company_202,2024-06-29,2024-06,unknown,796.0,9552.0,0.0,True,False,False,HealthTech,Enterprise,US,ads,too expensive
+C-a40fa4,A-4c6f11,Company_146,2024-06-29,2024-06,competitor,0.0,0.0,0.0,False,False,False,FinTech,,CA,organic,too expensive
+C-ba8af4,A-bb3bd4,Company_340,2024-06-30,2024-06,unknown,0.0,0.0,0.0,False,False,False,HealthTech,,US,ads,missing features
+C-575802,A-67be94,Company_276,2024-06-30,2024-06,competitor,7363.0,88356.0,13.72,False,False,False,EdTech,Enterprise,US,organic,too expensive
+C-be8018,A-684255,Company_20,2024-07-03,2024-07,unknown,980.0,11760.0,0.0,False,False,False,FinTech,Pro,US,ads,too expensive
+C-9e8172,A-ad64c6,Company_175,2024-07-03,2024-07,support,588.0,7056.0,19.08,False,False,False,DevTools,Pro,UK,event,missing features
+C-a47d71,A-f51f16,Company_282,2024-07-07,2024-07,features,49.0,588.0,0.0,False,False,False,HealthTech,Pro,US,partner,switched to competitor
+C-b08dda,A-7a0d69,Company_187,2024-07-09,2024-07,features,0.0,0.0,28.95,False,False,False,DevTools,,DE,ads,
+C-d2077d,A-cab532,Company_218,2024-07-10,2024-07,support,1519.0,18228.0,0.0,False,True,False,DevTools,Pro,FR,organic,too expensive
+C-2e2a3f,A-7df7a7,Company_125,2024-07-10,2024-07,budget,2587.0,31044.0,0.0,False,False,False,DevTools,Enterprise,US,organic,missing features
+C-2e2966,A-526d93,Company_66,2024-07-10,2024-07,features,8557.0,102684.0,34.4,False,True,False,HealthTech,Enterprise,FR,organic,
+C-cf246e,A-7f6b86,Company_299,2024-07-10,2024-07,pricing,2205.0,26460.0,5.27,False,False,False,HealthTech,Pro,US,partner,
+C-437da0,A-f6b2fb,Company_418,2024-07-11,2024-07,support,1127.0,13524.0,0.0,False,True,False,DevTools,Pro,AU,event,
+C-d33672,A-a1b80b,Company_184,2024-07-11,2024-07,budget,0.0,0.0,12.99,True,False,False,HealthTech,,US,organic,switched to competitor
+C-6b610a,A-df10db,Company_143,2024-07-12,2024-07,competitor,266.0,3192.0,0.0,False,False,False,DevTools,Basic,US,other,missing features
+C-21efb6,A-fa2041,Company_211,2024-07-13,2024-07,competitor,0.0,0.0,0.0,False,False,False,HealthTech,,US,organic,switched to competitor
+C-dcdebc,A-08e34e,Company_32,2024-07-13,2024-07,competitor,0.0,0.0,225.18,False,False,False,EdTech,,US,event,switched to competitor
+C-887a83,A-0baac2,Company_264,2024-07-15,2024-07,unknown,2786.0,33432.0,0.0,False,True,False,FinTech,Enterprise,DE,organic,missing features
+C-885a34,A-71615e,Company_167,2024-07-16,2024-07,pricing,0.0,0.0,0.0,False,True,False,EdTech,,US,organic,missing features
+C-7074f9,A-dcc3f1,Company_314,2024-07-16,2024-07,support,0.0,0.0,0.0,False,False,False,HealthTech,,US,event,too expensive
+C-974322,A-712533,Company_498,2024-07-18,2024-07,unknown,0.0,0.0,0.0,False,True,False,EdTech,,US,organic,missing features
+C-f477c9,A-3f9cc0,Company_359,2024-07-18,2024-07,pricing,0.0,0.0,0.0,False,False,False,HealthTech,,US,event,too expensive
+C-8d834b,A-798a3f,Company_463,2024-07-19,2024-07,support,589.0,7068.0,0.0,False,False,False,DevTools,Basic,FR,other,
+C-57871b,A-6a4e2d,Company_46,2024-07-19,2024-07,budget,686.0,8232.0,0.0,False,False,False,EdTech,Pro,UK,partner,
+C-f1268a,A-32728c,Company_54,2024-07-19,2024-07,budget,380.0,4560.0,7.58,True,True,False,DevTools,Basic,US,event,missing features
+C-533d1c,A-1619f8,Company_183,2024-07-19,2024-07,competitor,0.0,0.0,0.0,False,False,False,DevTools,,US,organic,
+C-f5dfda,A-2446e3,Company_241,2024-07-20,2024-07,competitor,0.0,0.0,34.87,True,True,True,EdTech,,IN,organic,missing features
+C-b6997d,A-4ae22a,Company_229,2024-07-20,2024-07,pricing,5572.0,66864.0,0.0,False,False,False,EdTech,Enterprise,US,other,
+C-55f4ec,A-0cc442,Company_198,2024-07-20,2024-07,pricing,1843.0,22116.0,0.0,False,False,False,EdTech,Basic,US,organic,too expensive
+C-9fd0cf,A-eb7fac,Company_28,2024-07-22,2024-07,unknown,343.0,4116.0,0.0,False,False,False,DevTools,Pro,US,organic,switched to competitor
+C-102614,A-96e141,Company_134,2024-07-22,2024-07,budget,285.0,3420.0,43.53,False,False,False,DevTools,Basic,UK,partner,too expensive
+C-921335,A-659280,Company_417,2024-07-23,2024-07,features,0.0,0.0,0.0,False,False,False,FinTech,,IN,event,too expensive
+C-f67026,A-b7ef83,Company_474,2024-07-24,2024-07,budget,8955.0,107460.0,60.25,False,True,False,Cybersecurity,Enterprise,UK,partner,missing features
+C-f6e873,A-3b5cd1,Company_49,2024-07-24,2024-07,support,0.0,0.0,35.3,False,False,False,FinTech,,US,event,too expensive
+C-4dfeb8,A-56962b,Company_177,2024-07-27,2024-07,unknown,0.0,0.0,45.83,False,False,False,EdTech,,UK,partner,switched to competitor
+C-7f85f4,A-bece89,Company_128,2024-07-27,2024-07,unknown,0.0,0.0,53.61,False,False,False,Cybersecurity,,IN,event,switched to competitor
+C-23b1d0,A-2446e3,Company_241,2024-07-29,2024-07,unknown,0.0,0.0,47.06,False,False,False,EdTech,,IN,organic,
+C-811879,A-ad64c6,Company_175,2024-07-29,2024-07,unknown,588.0,7056.0,0.0,False,True,False,DevTools,Pro,UK,event,
+C-865f19,A-c9bb3e,Company_336,2024-07-29,2024-07,pricing,1715.0,20580.0,0.0,False,False,False,EdTech,Pro,US,ads,switched to competitor
+C-2e9b92,A-855a48,Company_389,2024-08-01,2024-08,unknown,0.0,0.0,7.92,False,False,False,EdTech,,US,partner,too expensive
+C-1124ed,A-439b2f,Company_152,2024-08-02,2024-08,pricing,0.0,0.0,17.06,True,False,False,DevTools,,US,ads,
+C-345bbc,A-922109,Company_243,2024-08-03,2024-08,support,441.0,5292.0,0.0,False,True,True,Cybersecurity,Pro,US,ads,too expensive
+C-033d73,A-ffc04f,Company_307,2024-08-03,2024-08,unknown,637.0,7644.0,0.0,False,False,False,EdTech,Pro,US,ads,
+C-370175,A-9779ad,Company_171,2024-08-03,2024-08,competitor,0.0,0.0,0.0,False,False,False,Cybersecurity,,AU,event,missing features
+C-864169,A-526d93,Company_66,2024-08-05,2024-08,support,8557.0,102684.0,6.77,False,False,False,HealthTech,Enterprise,FR,organic,switched to competitor
+C-dd4207,A-f45426,Company_172,2024-08-05,2024-08,competitor,1791.0,21492.0,47.17,False,False,False,HealthTech,Enterprise,US,organic,missing features
+C-89af4e,A-d77f4c,Company_470,2024-08-06,2024-08,budget,196.0,2352.0,0.0,False,False,True,DevTools,Pro,US,partner,too expensive
+C-cc90be,A-d82ef9,Company_355,2024-08-06,2024-08,budget,1007.0,12084.0,74.94,False,False,False,EdTech,Basic,UK,other,switched to competitor
+C-65cff3,A-ccc747,Company_339,2024-08-07,2024-08,budget,1127.0,13524.0,104.25,False,True,False,HealthTech,Pro,FR,event,
+C-d8d1fd,A-5b1bcd,Company_166,2024-08-07,2024-08,competitor,1387.0,16644.0,4.45,False,False,False,DevTools,Basic,US,organic,
+C-33c706,A-ffdfd5,Company_365,2024-08-08,2024-08,features,147.0,1764.0,0.0,False,False,False,EdTech,Pro,US,organic,missing features
+C-bb3556,A-bcf664,Company_248,2024-08-08,2024-08,competitor,2388.0,28656.0,0.0,False,False,False,DevTools,Enterprise,US,other,
+C-b7dfcd,A-726cfa,Company_82,2024-08-08,2024-08,support,539.0,6468.0,122.11,False,False,False,DevTools,Pro,US,partner,too expensive
+C-5d91cd,A-3f9cc0,Company_359,2024-08-09,2024-08,features,0.0,0.0,0.0,False,False,False,HealthTech,,US,event,
+C-f81017,A-271f46,Company_84,2024-08-09,2024-08,features,0.0,0.0,0.0,True,False,False,DevTools,,US,event,missing features
+C-50dbff,A-31ab9a,Company_460,2024-08-09,2024-08,budget,0.0,0.0,0.0,False,False,False,FinTech,,DE,organic,switched to competitor
+C-8c9a9a,A-9f0b68,Company_489,2024-08-10,2024-08,features,0.0,0.0,0.0,False,True,False,EdTech,,US,ads,too expensive
+C-499165,A-8ae3fc,Company_495,2024-08-10,2024-08,budget,0.0,0.0,0.0,False,False,False,DevTools,,CA,ads,
+C-7befdc,A-9779ad,Company_171,2024-08-11,2024-08,features,0.0,0.0,0.0,False,False,False,Cybersecurity,,AU,event,too expensive
+C-59d7bd,A-0f3e88,Company_428,2024-08-11,2024-08,budget,343.0,4116.0,0.0,False,False,False,HealthTech,Pro,US,other,missing features
+C-1e0b1a,A-016043,Company_405,2024-08-11,2024-08,competitor,4776.0,57312.0,84.75,False,False,False,EdTech,Enterprise,CA,organic,switched to competitor
+C-4f6e40,A-cb5333,Company_370,2024-08-11,2024-08,features,1617.0,19404.0,0.0,False,False,False,DevTools,Pro,US,ads,too expensive
+C-5368b0,A-e83938,Company_111,2024-08-11,2024-08,pricing,0.0,0.0,0.0,False,False,False,DevTools,,UK,other,switched to competitor
+C-67d3e1,A-86fc1d,Company_328,2024-08-12,2024-08,support,494.0,5928.0,0.0,False,True,False,DevTools,Basic,UK,partner,
+C-b8127e,A-d792a6,Company_486,2024-08-13,2024-08,support,95.0,1140.0,0.0,False,False,False,DevTools,Basic,US,organic,missing features
+C-56b504,A-ef84cf,Company_274,2024-08-14,2024-08,unknown,152.0,1824.0,18.81,True,False,False,EdTech,Basic,US,partner,switched to competitor
+C-5d5768,A-bb1eaa,Company_468,2024-08-15,2024-08,pricing,0.0,0.0,0.0,False,False,True,Cybersecurity,,US,organic,too expensive
+C-9b6151,A-2bc93d,Company_43,2024-08-15,2024-08,competitor,266.0,3192.0,99.1,True,False,False,HealthTech,Basic,US,event,switched to competitor
+C-de3fd0,A-19b2c8,Company_476,2024-08-16,2024-08,pricing,0.0,0.0,0.0,False,False,False,DevTools,,IN,other,missing features
+C-9d36da,A-bcf664,Company_248,2024-08-17,2024-08,competitor,2388.0,28656.0,0.0,True,False,False,DevTools,Enterprise,US,other,
+C-8052a7,A-faa28c,Company_91,2024-08-20,2024-08,features,9552.0,114624.0,0.0,False,False,False,HealthTech,Enterprise,US,organic,
+C-6d80a6,A-02fac6,Company_52,2024-08-21,2024-08,support,0.0,0.0,0.0,False,False,False,FinTech,,US,event,missing features
+C-dcbfa4,A-4e44e8,Company_22,2024-08-25,2024-08,features,392.0,4704.0,35.48,False,True,False,DevTools,Pro,US,ads,too expensive
+C-cd7797,A-a8d89d,Company_326,2024-08-26,2024-08,pricing,0.0,0.0,0.0,False,False,False,EdTech,,US,ads,
+C-1f4cc0,A-56962b,Company_177,2024-08-26,2024-08,pricing,0.0,0.0,0.0,False,True,False,EdTech,,UK,partner,
+C-8ab44a,A-c58f49,Company_480,2024-08-27,2024-08,competitor,0.0,0.0,0.0,False,True,True,EdTech,,US,other,too expensive
+C-8b3048,A-034368,Company_353,2024-08-29,2024-08,features,0.0,0.0,0.0,False,True,False,EdTech,,US,event,
+C-249af9,A-ac14bb,Company_15,2024-08-29,2024-08,pricing,6965.0,83580.0,128.79,False,False,False,FinTech,Enterprise,US,partner,switched to competitor
+C-92f5cb,A-90a8c8,Company_249,2024-08-29,2024-08,support,0.0,0.0,0.0,False,False,False,FinTech,,AU,organic,missing features
+C-c54ef0,A-3b5cd1,Company_49,2024-08-30,2024-08,unknown,0.0,0.0,77.87,False,False,False,FinTech,,US,event,missing features
+C-29b7f7,A-8ae05d,Company_147,2024-08-30,2024-08,unknown,17114.0,205368.0,0.0,False,False,False,FinTech,Enterprise,IN,other,missing features
+C-09b7c7,A-08e34e,Company_32,2024-09-01,2024-09,features,0.0,0.0,3.57,False,False,False,EdTech,,US,event,missing features
+C-dd2ad2,A-30b4ca,Company_23,2024-09-01,2024-09,features,0.0,0.0,0.0,False,False,False,EdTech,,IN,organic,
+C-e49016,A-b7724f,Company_320,2024-09-01,2024-09,competitor,190.0,2280.0,111.42,True,False,False,HealthTech,Basic,UK,organic,switched to competitor
+C-ca81a1,A-ccc747,Company_339,2024-09-02,2024-09,competitor,1127.0,13524.0,0.0,False,False,False,HealthTech,Pro,FR,event,switched to competitor
+C-2fc9c4,A-b30291,Company_344,2024-09-03,2024-09,competitor,0.0,0.0,277.54,False,False,True,HealthTech,,US,event,too expensive
+C-3003bc,A-c58f49,Company_480,2024-09-03,2024-09,unknown,0.0,0.0,152.36,False,False,False,EdTech,,US,other,too expensive
+C-16ef52,A-9b9fe9,Company_71,2024-09-04,2024-09,features,245.0,2940.0,0.0,False,False,False,EdTech,Pro,AU,other,switched to competitor
+C-025044,A-098560,Company_349,2024-09-04,2024-09,pricing,551.0,6612.0,0.0,False,False,False,DevTools,Basic,UK,ads,too expensive
+C-370962,A-075038,Company_397,2024-09-05,2024-09,features,0.0,0.0,6.38,False,False,False,HealthTech,,UK,ads,
+C-13f833,A-4d1e75,Company_58,2024-09-05,2024-09,budget,0.0,0.0,0.0,False,False,False,DevTools,,US,other,missing features
+C-1a5a14,A-104f1a,Company_89,2024-09-06,2024-09,support,6027.0,72324.0,0.0,False,False,False,Cybersecurity,Pro,US,other,too expensive
+C-872bcf,A-6da850,Company_293,2024-09-07,2024-09,budget,114.0,1368.0,0.0,False,False,False,FinTech,Basic,IN,organic,switched to competitor
+C-4ab0e2,A-e7a1e2,Company_295,2024-09-08,2024-09,support,995.0,11940.0,0.0,False,True,False,Cybersecurity,Enterprise,US,event,missing features
+C-bc805f,A-50bb9f,Company_373,2024-09-08,2024-09,unknown,1764.0,21168.0,0.0,False,False,False,Cybersecurity,Pro,US,organic,too expensive
+C-a4a4a7,A-104f1a,Company_89,2024-09-09,2024-09,features,6027.0,72324.0,0.0,False,False,False,Cybersecurity,Pro,US,other,switched to competitor
+C-8f8593,A-05d3b3,Company_213,2024-09-09,2024-09,unknown,456.0,5472.0,0.0,False,False,False,DevTools,Basic,AU,ads,switched to competitor
+C-ba801a,A-7cfe77,Company_367,2024-09-09,2024-09,unknown,0.0,0.0,0.0,False,False,True,DevTools,,US,ads,
+C-555f55,A-794a0b,Company_168,2024-09-09,2024-09,budget,0.0,0.0,0.0,False,False,True,HealthTech,,DE,organic,switched to competitor
+C-fcfc3c,A-98a59a,Company_80,2024-09-11,2024-09,support,0.0,0.0,0.0,False,True,False,FinTech,,UK,partner,switched to competitor
+C-494a16,A-5a184f,Company_124,2024-09-11,2024-09,support,684.0,8208.0,0.0,False,False,False,DevTools,Basic,DE,other,switched to competitor
+C-fab429,A-180abf,Company_122,2024-09-12,2024-09,support,12736.0,152832.0,0.0,False,False,False,DevTools,Enterprise,US,event,
+C-a761a8,A-50bb9f,Company_373,2024-09-12,2024-09,unknown,1764.0,21168.0,0.0,True,False,True,Cybersecurity,Pro,US,organic,too expensive
+C-64ba8a,A-cc8c8f,Company_482,2024-09-12,2024-09,budget,0.0,0.0,0.0,False,True,False,DevTools,,US,ads,missing features
+C-7762fe,A-54ecc2,Company_289,2024-09-12,2024-09,unknown,0.0,0.0,0.0,False,True,False,Cybersecurity,,US,partner,missing features
+C-66d447,A-fda07f,Company_230,2024-09-13,2024-09,support,0.0,0.0,17.34,False,False,False,Cybersecurity,,FR,partner,missing features
+C-ad8b54,A-a09355,Company_459,2024-09-13,2024-09,support,686.0,8232.0,0.0,False,True,False,FinTech,Pro,US,organic,
+C-260dec,A-202b67,Company_305,2024-09-14,2024-09,pricing,2189.0,26268.0,9.28,False,False,False,HealthTech,Enterprise,US,organic,
+C-44918f,A-9208f0,Company_79,2024-09-15,2024-09,unknown,98.0,1176.0,0.0,True,True,False,EdTech,Pro,US,organic,too expensive
+C-ca5f4b,A-832ec2,Company_19,2024-09-15,2024-09,pricing,0.0,0.0,0.0,False,True,False,FinTech,,UK,event,switched to competitor
+C-0f0386,A-751c58,Company_393,2024-09-17,2024-09,budget,0.0,0.0,64.22,False,False,False,FinTech,,UK,organic,switched to competitor
+C-f79e5e,A-7dacce,Company_8,2024-09-18,2024-09,unknown,0.0,0.0,0.0,False,False,False,Cybersecurity,,CA,event,switched to competitor
+C-9cc7a5,A-8e47ca,Company_191,2024-09-18,2024-09,competitor,4975.0,59700.0,0.0,False,False,False,HealthTech,Enterprise,US,organic,too expensive
+C-c89493,A-3ce5b8,Company_256,2024-09-18,2024-09,features,0.0,0.0,261.49,False,False,False,FinTech,,IN,ads,too expensive
+C-1cf079,A-354f12,Company_201,2024-09-19,2024-09,competitor,0.0,0.0,0.0,False,False,True,FinTech,,US,ads,missing features
+C-108b2a,A-e08cd3,Company_475,2024-09-21,2024-09,competitor,3283.0,39396.0,0.0,False,False,False,FinTech,Pro,US,ads,switched to competitor
+C-9c4603,A-c58f49,Company_480,2024-09-21,2024-09,support,0.0,0.0,7.6,False,False,False,EdTech,,US,other,switched to competitor
+C-1b0bb3,A-81edc3,Company_236,2024-09-21,2024-09,pricing,0.0,0.0,10.91,False,False,False,Cybersecurity,,IN,ads,too expensive
+C-f78dc9,A-1619f8,Company_183,2024-09-21,2024-09,budget,0.0,0.0,0.0,False,False,False,DevTools,,US,organic,
+C-ee531b,A-751bd4,Company_408,2024-09-22,2024-09,budget,0.0,0.0,0.0,False,False,False,Cybersecurity,,UK,partner,
+C-23d5a9,A-54ecc2,Company_289,2024-09-22,2024-09,pricing,0.0,0.0,0.0,False,False,False,Cybersecurity,,US,partner,too expensive
+C-b4b58e,A-96e141,Company_134,2024-09-22,2024-09,budget,285.0,3420.0,0.0,False,False,False,DevTools,Basic,UK,partner,too expensive
+C-480232,A-31ab9a,Company_460,2024-09-23,2024-09,competitor,0.0,0.0,0.0,True,False,False,FinTech,,DE,organic,too expensive
+C-cc8de6,A-526d93,Company_66,2024-09-25,2024-09,support,8557.0,102684.0,0.0,False,True,False,HealthTech,Enterprise,FR,organic,missing features
+C-fb2a95,A-902ef7,Company_270,2024-09-26,2024-09,pricing,0.0,0.0,0.0,False,False,False,HealthTech,,US,other,too expensive
+C-915973,A-7e0a10,Company_64,2024-09-26,2024-09,budget,0.0,0.0,0.0,False,False,False,FinTech,,US,ads,missing features
+C-08b126,A-0cc442,Company_198,2024-09-26,2024-09,budget,1843.0,22116.0,0.0,True,True,False,EdTech,Basic,US,organic,too expensive
+C-b5bb09,A-0a62f5,Company_381,2024-09-27,2024-09,pricing,0.0,0.0,90.9,False,False,False,FinTech,,UK,partner,switched to competitor
+C-a1bcf0,A-5ed98d,Company_479,2024-09-27,2024-09,features,0.0,0.0,0.0,False,False,False,DevTools,,US,partner,missing features
+C-4b854f,A-ef84cf,Company_274,2024-09-28,2024-09,pricing,152.0,1824.0,0.0,True,True,False,EdTech,Basic,US,partner,too expensive
+C-5e0b68,A-1f559b,Company_357,2024-09-28,2024-09,features,1102.0,13224.0,0.0,False,False,False,HealthTech,Basic,US,organic,
+C-eb9d5e,A-eb1312,Company_322,2024-09-28,2024-09,unknown,475.0,5700.0,0.0,False,False,False,FinTech,Basic,US,partner,switched to competitor
+C-f5a863,A-e7a1e2,Company_295,2024-09-30,2024-09,budget,995.0,11940.0,6.2,True,False,False,Cybersecurity,Enterprise,US,event,
+C-38ef8e,A-0baac2,Company_264,2024-09-30,2024-09,pricing,2786.0,33432.0,0.0,False,False,False,FinTech,Enterprise,DE,organic,too expensive
+C-f180f4,A-ac14bb,Company_15,2024-10-01,2024-10,competitor,6965.0,83580.0,0.0,False,False,False,FinTech,Enterprise,US,partner,too expensive
+C-37929d,A-e1b9cd,Company_484,2024-10-01,2024-10,unknown,7960.0,95520.0,0.0,False,False,False,DevTools,Enterprise,US,event,switched to competitor
+C-9bb1b6,A-5ed98d,Company_479,2024-10-02,2024-10,competitor,0.0,0.0,0.0,False,False,True,DevTools,,US,partner,missing features
+C-3091b6,A-eb1312,Company_322,2024-10-03,2024-10,unknown,475.0,5700.0,0.0,False,False,False,FinTech,Basic,US,partner,
+C-ab36fc,A-f03140,Company_209,2024-10-03,2024-10,competitor,0.0,0.0,0.0,False,False,False,DevTools,,IN,event,missing features
+C-600a7c,A-9ee962,Company_59,2024-10-03,2024-10,support,171.0,2052.0,0.0,False,False,True,HealthTech,Basic,US,ads,
+C-f8d15f,A-c9bb3e,Company_336,2024-10-03,2024-10,unknown,1715.0,20580.0,0.0,False,False,False,EdTech,Pro,US,ads,
+C-23ca8f,A-d77f4c,Company_470,2024-10-03,2024-10,unknown,196.0,2352.0,0.0,False,False,True,DevTools,Pro,US,partner,
+C-3292be,A-592832,Company_10,2024-10-04,2024-10,support,2156.0,25872.0,22.66,False,False,False,Cybersecurity,Pro,US,organic,switched to competitor
+C-d85c26,A-42e5e1,Company_118,2024-10-04,2024-10,pricing,3980.0,47760.0,0.0,True,False,False,DevTools,Enterprise,US,ads,too expensive
+C-17044c,A-bcf664,Company_248,2024-10-04,2024-10,features,2388.0,28656.0,75.32,True,False,False,DevTools,Enterprise,US,other,too expensive
+C-cdb4d0,A-c222ab,Company_206,2024-10-05,2024-10,support,608.0,7296.0,0.0,False,False,False,Cybersecurity,Basic,US,other,
+C-935f48,A-34ea2f,Company_436,2024-10-05,2024-10,unknown,4179.0,50148.0,0.0,False,True,False,HealthTech,Enterprise,US,organic,
+C-92e7a2,A-d535f6,Company_421,2024-10-05,2024-10,unknown,0.0,0.0,0.0,False,True,False,DevTools,,US,organic,missing features
+C-020446,A-0cc442,Company_198,2024-10-06,2024-10,unknown,1843.0,22116.0,0.0,True,True,False,EdTech,Basic,US,organic,switched to competitor
+C-100b97,A-0a282f,Company_2,2024-10-06,2024-10,features,1194.0,14328.0,0.0,False,False,False,DevTools,Enterprise,US,organic,switched to competitor
+C-ef9abf,A-a33200,Company_352,2024-10-07,2024-10,features,5771.0,69252.0,21.61,False,True,False,HealthTech,Enterprise,US,partner,too expensive
+C-2d8e22,A-fce879,Company_291,2024-10-07,2024-10,support,0.0,0.0,0.0,False,False,False,EdTech,,UK,partner,switched to competitor
+C-1965c1,A-9f9299,Company_133,2024-10-08,2024-10,competitor,1372.0,16464.0,0.0,False,False,False,FinTech,Pro,US,organic,
+C-2fb169,A-0532a9,Company_170,2024-10-09,2024-10,pricing,0.0,0.0,2.4,False,False,False,FinTech,,IN,event,too expensive
+C-a41660,A-3cc791,Company_423,2024-10-09,2024-10,features,0.0,0.0,0.0,True,False,False,EdTech,,US,other,
+C-95f56e,A-7f29a7,Company_386,2024-10-09,2024-10,unknown,8159.0,97908.0,23.97,False,True,False,Cybersecurity,Enterprise,UK,event,switched to competitor
+C-9328ba,A-0a62f5,Company_381,2024-10-10,2024-10,features,0.0,0.0,0.0,False,False,False,FinTech,,UK,partner,switched to competitor
+C-79999b,A-58b9ff,Company_425,2024-10-10,2024-10,pricing,398.0,4776.0,0.0,False,False,False,DevTools,Enterprise,IN,partner,too expensive
+C-25c0d2,A-e693b6,Company_240,2024-10-10,2024-10,budget,1045.0,12540.0,0.0,False,False,True,FinTech,Basic,AU,event,missing features
+C-8eba65,A-dcc3f1,Company_314,2024-10-10,2024-10,features,0.0,0.0,0.0,False,False,False,HealthTech,,US,event,switched to competitor
+C-860574,A-4e44e8,Company_22,2024-10-11,2024-10,budget,392.0,4704.0,0.0,True,False,False,DevTools,Pro,US,ads,switched to competitor
+C-fdb715,A-241e75,Company_242,2024-10-11,2024-10,unknown,0.0,0.0,0.0,False,False,False,EdTech,,US,partner,
+C-02719d,A-5247b3,Company_375,2024-10-12,2024-10,support,0.0,0.0,28.84,False,False,True,FinTech,,UK,partner,missing features
+C-211191,A-781cc0,Company_499,2024-10-12,2024-10,support,1372.0,16464.0,0.0,False,True,False,EdTech,Pro,US,organic,
+C-66b3fa,A-378b99,Company_60,2024-10-12,2024-10,pricing,1592.0,19104.0,0.0,False,False,False,EdTech,Enterprise,UK,ads,switched to competitor
+C-156544,A-d42431,Company_378,2024-10-12,2024-10,budget,418.0,5016.0,17.42,False,True,False,FinTech,Basic,FR,ads,switched to competitor
+C-f7846a,A-117171,Company_135,2024-10-13,2024-10,budget,2205.0,26460.0,0.0,False,False,False,HealthTech,Pro,FR,organic,switched to competitor
+C-8a3bc6,A-3b37d9,Company_384,2024-10-13,2024-10,support,4577.0,54924.0,0.0,False,False,False,FinTech,Enterprise,US,event,switched to competitor
+C-9c899e,A-1e1b80,Company_416,2024-10-14,2024-10,competitor,0.0,0.0,0.0,False,False,False,FinTech,,CA,other,
+C-edb201,A-a7bd4b,Company_363,2024-10-15,2024-10,features,171.0,2052.0,0.0,False,False,False,Cybersecurity,Basic,US,ads,too expensive
+C-b3c3ce,A-9f2731,Company_24,2024-10-15,2024-10,features,0.0,0.0,0.0,False,False,False,FinTech,,IN,event,
+C-23a031,A-5247b3,Company_375,2024-10-16,2024-10,pricing,0.0,0.0,0.0,False,False,False,FinTech,,UK,partner,
+C-0ba0a0,A-22d9d2,Company_188,2024-10-17,2024-10,pricing,1568.0,18816.0,0.0,False,False,False,DevTools,Pro,FR,event,
+C-c3b1e4,A-df1e44,Company_323,2024-10-17,2024-10,budget,2388.0,28656.0,0.0,False,False,False,Cybersecurity,Enterprise,UK,organic,too expensive
+C-7f0644,A-ae052e,Company_132,2024-10-17,2024-10,budget,1960.0,23520.0,0.0,False,False,False,FinTech,Pro,CA,other,too expensive
+C-6ab303,A-4c6f11,Company_146,2024-10-18,2024-10,competitor,0.0,0.0,0.0,False,False,False,FinTech,,CA,organic,too expensive
+C-0f75be,A-0baac2,Company_264,2024-10-18,2024-10,features,2786.0,33432.0,30.73,False,False,False,FinTech,Enterprise,DE,organic,too expensive
+C-675c0a,A-a09355,Company_459,2024-10-18,2024-10,support,686.0,8232.0,135.11,False,False,False,FinTech,Pro,US,organic,
+C-3018d4,A-34ea2f,Company_436,2024-10-19,2024-10,unknown,4179.0,50148.0,1.85,False,True,False,HealthTech,Enterprise,US,organic,too expensive
+C-2e2f04,A-2d1036,Company_399,2024-10-19,2024-10,budget,13731.0,164772.0,0.0,False,True,False,FinTech,Enterprise,US,ads,missing features
+C-53546c,A-e61e98,Company_115,2024-10-19,2024-10,features,0.0,0.0,0.0,False,False,True,FinTech,,US,partner,switched to competitor
+C-cc0058,A-f3ff05,Company_44,2024-10-20,2024-10,unknown,38.0,456.0,0.0,False,False,False,FinTech,Basic,IN,other,too expensive
+C-62e7a3,A-ac85cd,Company_485,2024-10-20,2024-10,features,2597.0,31164.0,83.94,False,False,False,EdTech,Pro,US,partner,
+C-89198d,A-038089,Company_156,2024-10-21,2024-10,competitor,0.0,0.0,0.0,False,False,False,DevTools,,FR,other,
+C-2d4533,A-117171,Company_135,2024-10-22,2024-10,features,2205.0,26460.0,102.86,False,False,False,HealthTech,Pro,FR,organic,switched to competitor
+C-ae47d1,A-425e76,Company_110,2024-10-22,2024-10,competitor,6368.0,76416.0,0.0,False,False,False,DevTools,Enterprise,UK,other,switched to competitor
+C-515343,A-b54c01,Company_354,2024-10-23,2024-10,budget,0.0,0.0,0.0,False,True,False,DevTools,,US,event,too expensive
+C-efed73,A-9123ac,Company_219,2024-10-23,2024-10,competitor,0.0,0.0,0.0,False,True,False,Cybersecurity,,DE,organic,missing features
+C-47694c,A-0cc442,Company_198,2024-10-23,2024-10,budget,1843.0,22116.0,59.52,False,False,False,EdTech,Basic,US,organic,
+C-c82861,A-e351e1,Company_62,2024-10-24,2024-10,budget,627.0,7524.0,0.0,False,False,False,EdTech,Basic,US,other,switched to competitor
+C-2cec1c,A-712f1c,Company_331,2024-10-24,2024-10,budget,3383.0,40596.0,68.99,False,False,False,DevTools,Enterprise,US,ads,
+C-f208d4,A-6da850,Company_293,2024-10-25,2024-10,competitor,114.0,1368.0,0.0,False,False,False,FinTech,Basic,IN,organic,missing features
+C-816288,A-c37cab,Company_278,2024-10-27,2024-10,pricing,19502.0,234024.0,4.03,False,False,False,Cybersecurity,Enterprise,UK,event,switched to competitor
+C-f6f8a5,A-2d1036,Company_399,2024-10-28,2024-10,pricing,13731.0,164772.0,39.09,True,True,False,FinTech,Enterprise,US,ads,switched to competitor
+C-07fd6b,A-e351e1,Company_62,2024-10-30,2024-10,unknown,627.0,7524.0,113.84,False,False,True,EdTech,Basic,US,other,missing features
+C-f33efc,A-8ed5dd,Company_222,2024-10-30,2024-10,support,95.0,1140.0,0.0,False,True,True,EdTech,Basic,UK,event,switched to competitor
+C-0340b2,A-029f69,Company_129,2024-10-31,2024-10,competitor,285.0,3420.0,0.0,False,False,False,Cybersecurity,Basic,CA,event,switched to competitor
+C-06a2e6,A-bbc346,Company_138,2024-10-31,2024-10,competitor,980.0,11760.0,0.0,False,True,False,FinTech,Pro,US,partner,too expensive
+C-e6a0f0,A-ccabf0,Company_471,2024-10-31,2024-10,features,98.0,1176.0,0.0,False,False,False,HealthTech,Pro,IN,organic,too expensive
+C-c4e0b8,A-b179bf,Company_348,2024-10-31,2024-10,support,0.0,0.0,0.0,False,False,False,Cybersecurity,,IN,ads,too expensive
+C-c4582f,A-9f0b68,Company_489,2024-11-01,2024-11,pricing,0.0,0.0,0.0,False,True,False,EdTech,,US,ads,
+C-ff002d,A-8ed5dd,Company_222,2024-11-02,2024-11,unknown,95.0,1140.0,0.0,False,False,False,EdTech,Basic,UK,event,
+C-ca1941,A-37f969,Company_150,2024-11-03,2024-11,pricing,0.0,0.0,0.0,False,False,False,HealthTech,,IN,partner,too expensive
+C-07ec1f,A-bbc346,Company_138,2024-11-03,2024-11,competitor,980.0,11760.0,15.46,False,False,False,FinTech,Pro,US,partner,switched to competitor
+C-f6fba0,A-f92792,Company_67,2024-11-03,2024-11,features,0.0,0.0,0.0,True,False,False,FinTech,,US,ads,
+C-5b6094,A-296d7c,Company_182,2024-11-04,2024-11,budget,0.0,0.0,0.0,False,False,False,DevTools,,DE,other,too expensive
+C-07be44,A-751c58,Company_393,2024-11-05,2024-11,budget,0.0,0.0,0.0,True,False,False,FinTech,,UK,organic,missing features
+C-a4f797,A-cd458b,Company_430,2024-11-07,2024-11,budget,551.0,6612.0,0.0,False,False,False,DevTools,Basic,US,other,switched to competitor
+C-3efa9b,A-cdf020,Company_345,2024-11-07,2024-11,support,4577.0,54924.0,0.0,True,False,False,DevTools,Enterprise,AU,organic,too expensive
+C-615769,A-ccb686,Company_491,2024-11-08,2024-11,unknown,190.0,2280.0,0.0,False,False,False,DevTools,Basic,US,other,switched to competitor
+C-562e14,A-c16cf7,Company_377,2024-11-08,2024-11,budget,4776.0,57312.0,0.0,False,True,False,EdTech,Enterprise,US,event,
+C-109d03,A-1f0ac7,Company_3,2024-11-08,2024-11,support,0.0,0.0,0.0,False,True,False,HealthTech,,UK,other,missing features
+C-75fdd6,A-0f7d77,Company_457,2024-11-09,2024-11,competitor,0.0,0.0,0.0,True,False,False,FinTech,,IN,partner,missing features
+C-02604c,A-9208f0,Company_79,2024-11-09,2024-11,features,98.0,1176.0,0.0,True,False,False,EdTech,Pro,US,organic,too expensive
+C-3db212,A-e40f45,Company_317,2024-11-09,2024-11,budget,399.0,4788.0,101.23,False,False,False,HealthTech,Basic,US,organic,missing features
+C-8f9053,A-c1e51e,Company_173,2024-11-09,2024-11,pricing,779.0,9348.0,0.0,False,False,False,FinTech,Basic,US,organic,missing features
+C-785e8e,A-f25509,Company_92,2024-11-10,2024-11,features,0.0,0.0,0.0,False,False,False,EdTech,,US,other,
+C-48906a,A-5a92e7,Company_413,2024-11-11,2024-11,budget,209.0,2508.0,0.0,False,True,False,HealthTech,Basic,US,ads,missing features
+C-ca1379,A-ee42db,Company_77,2024-11-12,2024-11,unknown,0.0,0.0,23.52,False,False,False,EdTech,,DE,ads,
+C-59499c,A-fd7ad3,Company_100,2024-11-12,2024-11,pricing,2388.0,28656.0,70.03,False,False,False,Cybersecurity,Enterprise,US,event,switched to competitor
+C-d84a6d,A-a45270,Company_37,2024-11-12,2024-11,pricing,147.0,1764.0,0.0,False,False,False,HealthTech,Pro,US,ads,missing features
+C-a174be,A-b07346,Company_269,2024-11-12,2024-11,budget,0.0,0.0,0.0,False,False,False,HealthTech,,US,partner,missing features
+C-02f4fa,A-ae052e,Company_132,2024-11-13,2024-11,unknown,1960.0,23520.0,0.0,False,False,False,FinTech,Pro,CA,other,too expensive
+C-192e1d,A-716841,Company_437,2024-11-13,2024-11,unknown,0.0,0.0,0.0,False,False,False,FinTech,,US,other,too expensive
+C-49de12,A-5c9849,Company_362,2024-11-13,2024-11,unknown,18109.0,217308.0,0.0,False,False,True,EdTech,Enterprise,IN,partner,too expensive
+C-c5e093,A-c16101,Company_139,2024-11-13,2024-11,features,0.0,0.0,0.0,True,False,False,EdTech,,IN,other,too expensive
+C-fcbd6e,A-1e1b80,Company_416,2024-11-13,2024-11,features,0.0,0.0,0.0,False,False,False,FinTech,,CA,other,switched to competitor
+C-4f7342,A-f45426,Company_172,2024-11-13,2024-11,pricing,1791.0,21492.0,0.0,False,False,False,HealthTech,Enterprise,US,organic,switched to competitor
+C-f0bd80,A-117171,Company_135,2024-11-14,2024-11,pricing,2205.0,26460.0,0.0,False,False,False,HealthTech,Pro,FR,organic,
+C-9a1ccc,A-b2af2e,Company_227,2024-11-14,2024-11,pricing,0.0,0.0,0.0,False,False,False,Cybersecurity,,UK,event,
+C-ffc2b8,A-0354fe,Company_380,2024-11-15,2024-11,unknown,646.0,7752.0,0.0,False,False,False,Cybersecurity,Basic,US,other,switched to competitor
+C-4f6d90,A-6a7c9d,Company_324,2024-11-15,2024-11,features,893.0,10716.0,178.84,False,False,False,Cybersecurity,Basic,US,organic,missing features
+C-bedd8c,A-1b9609,Company_5,2024-11-16,2024-11,unknown,196.0,2352.0,0.0,False,False,False,EdTech,Pro,IN,ads,
+C-4bbb74,A-c37cab,Company_278,2024-11-16,2024-11,competitor,19502.0,234024.0,0.0,False,False,False,Cybersecurity,Enterprise,UK,event,missing features
+C-05bc56,A-533452,Company_279,2024-11-17,2024-11,features,441.0,5292.0,0.0,True,False,True,DevTools,Pro,AU,organic,missing features
+C-22d30d,A-d3c88e,Company_490,2024-11-18,2024-11,support,0.0,0.0,0.0,False,False,False,DevTools,,US,event,too expensive
+C-f3aca2,A-439b2f,Company_152,2024-11-18,2024-11,features,0.0,0.0,0.0,False,False,False,DevTools,,US,ads,switched to competitor
+C-e20cc6,A-cc102e,Company_443,2024-11-19,2024-11,pricing,2058.0,24696.0,0.0,False,False,False,HealthTech,Pro,US,partner,too expensive
+C-bb8317,A-533452,Company_279,2024-11-19,2024-11,features,441.0,5292.0,0.0,False,False,False,DevTools,Pro,AU,organic,
+C-ce47da,A-cc102e,Company_443,2024-11-19,2024-11,pricing,2058.0,24696.0,61.1,False,False,False,HealthTech,Pro,US,partner,switched to competitor
+C-7ab794,A-ef84cf,Company_274,2024-11-20,2024-11,support,152.0,1824.0,0.0,False,False,False,EdTech,Basic,US,partner,too expensive
+C-5cd282,A-df1e44,Company_323,2024-11-20,2024-11,budget,2388.0,28656.0,0.0,False,False,False,Cybersecurity,Enterprise,UK,organic,missing features
+C-30462f,A-bb1486,Company_265,2024-11-21,2024-11,budget,779.0,9348.0,0.0,False,False,False,HealthTech,Basic,US,organic,switched to competitor
+C-af7968,A-712426,Company_155,2024-11-21,2024-11,pricing,735.0,8820.0,0.0,False,True,False,HealthTech,Pro,US,other,missing features
+C-a403fc,A-6a7c9d,Company_324,2024-11-21,2024-11,support,893.0,10716.0,0.0,False,False,False,Cybersecurity,Basic,US,organic,too expensive
+C-8a2d9d,A-0651a4,Company_255,2024-11-22,2024-11,features,0.0,0.0,0.0,False,False,True,HealthTech,,FR,organic,missing features
+C-bb9db4,A-659280,Company_417,2024-11-22,2024-11,pricing,0.0,0.0,27.75,False,False,False,FinTech,,IN,event,switched to competitor
+C-b6bc5f,A-bb1486,Company_265,2024-11-23,2024-11,competitor,779.0,9348.0,0.0,True,False,True,HealthTech,Basic,US,organic,switched to competitor
+C-573a5c,A-dec005,Company_445,2024-11-23,2024-11,support,10746.0,128952.0,0.0,False,False,False,HealthTech,Enterprise,US,partner,missing features
+C-2299d7,A-fd7ad3,Company_100,2024-11-23,2024-11,support,2388.0,28656.0,0.0,False,False,False,Cybersecurity,Enterprise,US,event,too expensive
+C-695fcd,A-2e4581,Company_0,2024-11-23,2024-11,budget,0.0,0.0,0.0,False,False,False,EdTech,,US,partner,switched to competitor
+C-4a3e8e,A-54ecc2,Company_289,2024-11-23,2024-11,support,0.0,0.0,0.0,False,True,False,Cybersecurity,,US,partner,
+C-02a354,A-ccb686,Company_491,2024-11-24,2024-11,competitor,190.0,2280.0,25.92,False,False,False,DevTools,Basic,US,other,
+C-85e84b,A-4814a3,Company_337,2024-11-25,2024-11,pricing,17313.0,207756.0,0.0,False,False,False,Cybersecurity,Enterprise,IN,event,too expensive
+C-2886ac,A-bcbe98,Company_452,2024-11-25,2024-11,competitor,0.0,0.0,0.0,False,False,False,Cybersecurity,,US,other,missing features
+C-2c9dae,A-b179bf,Company_348,2024-11-25,2024-11,features,0.0,0.0,0.0,False,False,False,Cybersecurity,,IN,ads,
+C-dfe189,A-05f0e5,Company_40,2024-11-25,2024-11,features,0.0,0.0,72.19,False,True,False,FinTech,,US,partner,
+C-4b071b,A-118d55,Company_65,2024-11-25,2024-11,unknown,5771.0,69252.0,0.0,False,True,True,Cybersecurity,Enterprise,US,organic,missing features
+C-3dbe46,A-76fa4d,Company_226,2024-11-26,2024-11,unknown,13731.0,164772.0,1.55,False,False,False,HealthTech,Enterprise,US,event,too expensive
+C-7f909a,A-d535f6,Company_421,2024-11-26,2024-11,features,0.0,0.0,0.0,False,False,False,DevTools,,US,organic,switched to competitor
+C-ac853d,A-0354fe,Company_380,2024-11-26,2024-11,support,646.0,7752.0,0.0,False,False,True,Cybersecurity,Basic,US,other,switched to competitor
+C-2ce12e,A-712426,Company_155,2024-11-26,2024-11,pricing,735.0,8820.0,0.0,True,False,False,HealthTech,Pro,US,other,
+C-48f456,A-8bde0c,Company_287,2024-11-28,2024-11,features,588.0,7056.0,0.0,False,False,False,DevTools,Pro,US,organic,missing features
+C-0baa74,A-558c72,Company_438,2024-11-28,2024-11,support,2388.0,28656.0,43.01,False,False,False,FinTech,Enterprise,US,organic,switched to competitor
+C-258ade,A-5f2961,Company_284,2024-11-28,2024-11,pricing,0.0,0.0,6.6,False,False,False,HealthTech,,US,partner,switched to competitor
+C-8b229b,A-44dc83,Company_35,2024-11-29,2024-11,unknown,0.0,0.0,98.48,False,False,True,EdTech,,FR,other,missing features
+C-d7ded6,A-e888d1,Company_102,2024-11-29,2024-11,features,3184.0,38208.0,6.38,False,False,False,Cybersecurity,Enterprise,US,other,switched to competitor
+C-762dd4,A-396e5f,Company_30,2024-11-30,2024-11,features,0.0,0.0,0.0,False,False,False,Cybersecurity,,CA,other,too expensive
+C-9b80de,A-533452,Company_279,2024-12-01,2024-12,pricing,441.0,5292.0,132.32,False,False,False,DevTools,Pro,AU,organic,missing features
+C-990050,A-4f18f0,Company_145,2024-12-01,2024-12,features,475.0,5700.0,0.0,False,False,False,DevTools,Basic,CA,other,missing features
+C-62ad35,A-6965e1,Company_379,2024-12-02,2024-12,budget,0.0,0.0,0.0,False,False,False,DevTools,,US,organic,
+C-7d13bf,A-78f02b,Company_329,2024-12-02,2024-12,unknown,0.0,0.0,0.0,False,False,False,HealthTech,,US,event,missing features
+C-118bea,A-65aeb5,Company_120,2024-12-02,2024-12,budget,171.0,2052.0,0.0,True,True,False,DevTools,Basic,US,partner,missing features
+C-ac34ca,A-ab438f,Company_233,2024-12-02,2024-12,budget,637.0,7644.0,0.0,False,True,True,Cybersecurity,Pro,US,ads,
+C-217360,A-76fa4d,Company_226,2024-12-03,2024-12,pricing,13731.0,164772.0,31.49,False,False,False,HealthTech,Enterprise,US,event,too expensive
+C-fad4d3,A-d77f4c,Company_470,2024-12-03,2024-12,unknown,196.0,2352.0,0.0,False,False,False,DevTools,Pro,US,partner,too expensive
+C-78a2bb,A-fce879,Company_291,2024-12-03,2024-12,features,0.0,0.0,0.0,False,True,False,EdTech,,UK,partner,switched to competitor
+C-c3815e,A-6965e1,Company_379,2024-12-04,2024-12,unknown,0.0,0.0,0.0,False,False,False,DevTools,,US,organic,switched to competitor
+C-ae25d5,A-149a69,Company_302,2024-12-04,2024-12,pricing,0.0,0.0,0.0,False,True,False,DevTools,,US,event,
+C-1f8fd5,A-e351e1,Company_62,2024-12-04,2024-12,support,627.0,7524.0,0.0,True,True,True,EdTech,Basic,US,other,
+C-c9b84b,A-158f4e,Company_180,2024-12-04,2024-12,features,1159.0,13908.0,0.0,False,False,False,FinTech,Basic,IN,other,
+C-36a955,A-96bbc6,Company_342,2024-12-04,2024-12,competitor,0.0,0.0,0.0,False,True,False,Cybersecurity,,US,organic,switched to competitor
+C-6cbc28,A-09316c,Company_341,2024-12-05,2024-12,unknown,0.0,0.0,0.0,False,False,False,FinTech,,AU,organic,switched to competitor
+C-65b589,A-7a0d69,Company_187,2024-12-05,2024-12,competitor,0.0,0.0,0.0,False,False,True,DevTools,,DE,ads,switched to competitor
+C-cea92d,A-2e4581,Company_0,2024-12-05,2024-12,competitor,0.0,0.0,0.0,False,True,False,EdTech,,US,partner,
+C-a6d0e1,A-b179bf,Company_348,2024-12-05,2024-12,features,0.0,0.0,0.0,False,False,False,Cybersecurity,,IN,ads,missing features
+C-149fc9,A-e1462e,Company_217,2024-12-05,2024-12,competitor,0.0,0.0,0.0,False,False,False,FinTech,,UK,partner,switched to competitor
+C-a45909,A-bf7919,Company_426,2024-12-06,2024-12,support,735.0,8820.0,0.0,False,False,False,HealthTech,Pro,US,organic,
+C-88a176,A-d922bf,Company_221,2024-12-06,2024-12,support,2985.0,35820.0,11.13,False,False,True,HealthTech,Enterprise,US,ads,too expensive
+C-48c0c8,A-53f4e3,Company_194,2024-12-06,2024-12,competitor,3980.0,47760.0,0.0,True,False,True,Cybersecurity,Enterprise,UK,event,too expensive
+C-736efa,A-b78bf8,Company_148,2024-12-06,2024-12,unknown,0.0,0.0,0.0,False,False,False,DevTools,,US,event,
+C-ebc01c,A-bd4513,Company_205,2024-12-07,2024-12,features,2450.0,29400.0,0.0,False,False,True,DevTools,Pro,AU,event,switched to competitor
+C-105c4c,A-0a62f5,Company_381,2024-12-07,2024-12,budget,0.0,0.0,21.95,False,False,True,FinTech,,UK,partner,
+C-065699,A-c16cf7,Company_377,2024-12-07,2024-12,support,4776.0,57312.0,0.0,False,False,False,EdTech,Enterprise,US,event,too expensive
+C-fe3853,A-f51f16,Company_282,2024-12-07,2024-12,competitor,49.0,588.0,0.0,False,True,True,HealthTech,Pro,US,partner,too expensive
+C-66c9fe,A-86902e,Company_169,2024-12-07,2024-12,features,0.0,0.0,0.0,False,False,False,HealthTech,,IN,other,
+C-3b399f,A-7dacce,Company_8,2024-12-08,2024-12,features,0.0,0.0,0.0,False,True,False,Cybersecurity,,CA,event,
+C-c6998d,A-956988,Company_14,2024-12-08,2024-12,budget,0.0,0.0,0.0,False,True,False,EdTech,,UK,ads,missing features
+C-7fcce6,A-4bfa33,Company_251,2024-12-08,2024-12,unknown,441.0,5292.0,0.0,False,False,False,Cybersecurity,Pro,US,event,missing features
+C-7e5a22,A-6965e1,Company_379,2024-12-09,2024-12,features,0.0,0.0,0.0,False,False,False,DevTools,,US,organic,
+C-6e6bcf,A-7c6b6b,Company_223,2024-12-09,2024-12,budget,294.0,3528.0,0.0,False,False,False,FinTech,Pro,US,other,too expensive
+C-bd5e5e,A-bd4513,Company_205,2024-12-09,2024-12,budget,2450.0,29400.0,35.14,False,False,False,DevTools,Pro,AU,event,too expensive
+C-fd2fe4,A-78f02b,Company_329,2024-12-09,2024-12,budget,0.0,0.0,0.0,False,False,False,HealthTech,,US,event,too expensive
+C-a119b0,A-9f2731,Company_24,2024-12-09,2024-12,unknown,0.0,0.0,136.94,False,False,False,FinTech,,IN,event,missing features
+C-e26b7f,A-781cc0,Company_499,2024-12-09,2024-12,budget,1372.0,16464.0,0.0,False,True,False,EdTech,Pro,US,organic,too expensive
+C-e2ecb7,A-e7a1e2,Company_295,2024-12-11,2024-12,features,995.0,11940.0,0.0,False,False,False,Cybersecurity,Enterprise,US,event,
+C-6b9663,A-104f1a,Company_89,2024-12-11,2024-12,unknown,6027.0,72324.0,0.0,False,False,False,Cybersecurity,Pro,US,other,missing features
+C-374d5d,A-c43359,Company_83,2024-12-12,2024-12,unknown,722.0,8664.0,0.0,False,True,False,FinTech,Basic,US,organic,too expensive
+C-8d3540,A-37f969,Company_150,2024-12-12,2024-12,competitor,0.0,0.0,50.41,False,False,False,HealthTech,,IN,partner,
+C-f68651,A-eafc6e,Company_149,2024-12-12,2024-12,unknown,0.0,0.0,0.0,False,False,False,DevTools,,US,partner,
+C-65ad11,A-39ddf4,Company_435,2024-12-13,2024-12,support,1960.0,23520.0,0.0,False,False,False,EdTech,Pro,US,partner,
+C-eb8f3d,A-0be015,Company_454,2024-12-13,2024-12,unknown,361.0,4332.0,74.68,False,False,False,FinTech,Basic,US,event,too expensive
+C-5d5a64,A-c70870,Company_253,2024-12-13,2024-12,competitor,0.0,0.0,0.0,False,False,False,Cybersecurity,,US,partner,switched to competitor
+C-36d17e,A-ac85cd,Company_485,2024-12-13,2024-12,pricing,2597.0,31164.0,102.39,True,False,False,EdTech,Pro,US,partner,
+C-b0b16c,A-ae052e,Company_132,2024-12-14,2024-12,competitor,1960.0,23520.0,0.0,False,False,False,FinTech,Pro,CA,other,too expensive
+C-10ce15,A-029f69,Company_129,2024-12-14,2024-12,competitor,285.0,3420.0,32.73,False,False,False,Cybersecurity,Basic,CA,event,too expensive
+C-49868d,A-309e54,Company_371,2024-12-14,2024-12,support,1617.0,19404.0,106.67,False,False,False,DevTools,Pro,US,other,missing features
+C-ec714a,A-533452,Company_279,2024-12-16,2024-12,support,441.0,5292.0,15.23,False,False,False,DevTools,Pro,AU,organic,missing features
+C-1dce6d,A-751c58,Company_393,2024-12-16,2024-12,budget,0.0,0.0,0.0,False,False,False,FinTech,,UK,organic,too expensive
+C-f49d4c,A-65c341,Company_308,2024-12-16,2024-12,unknown,1911.0,22932.0,0.0,False,False,False,FinTech,Pro,US,ads,switched to competitor
+C-190a42,A-5fe118,Company_374,2024-12-16,2024-12,features,0.0,0.0,114.86,False,False,False,Cybersecurity,,US,other,
+C-58deed,A-81edc3,Company_236,2024-12-16,2024-12,support,0.0,0.0,0.0,False,False,False,Cybersecurity,,IN,ads,too expensive
+C-acbc2b,A-249769,Company_214,2024-12-16,2024-12,budget,0.0,0.0,0.0,False,False,False,Cybersecurity,,US,event,
+C-72d074,A-cc1d8d,Company_440,2024-12-17,2024-12,features,0.0,0.0,0.0,False,False,False,FinTech,,US,other,too expensive
+C-2608a3,A-bf7919,Company_426,2024-12-17,2024-12,features,735.0,8820.0,0.0,False,False,True,HealthTech,Pro,US,organic,too expensive
+C-d9a1f3,A-118f1c,Company_492,2024-12-17,2024-12,budget,25472.0,305664.0,0.0,False,False,False,Cybersecurity,Enterprise,US,other,
+C-c6f6fe,A-922109,Company_243,2024-12-17,2024-12,support,441.0,5292.0,0.0,False,False,False,Cybersecurity,Pro,US,ads,
+C-d47c85,A-c37601,Company_48,2024-12-17,2024-12,support,2985.0,35820.0,0.0,False,False,False,EdTech,Enterprise,US,partner,switched to competitor
+C-cf17ca,A-e08cd3,Company_475,2024-12-17,2024-12,features,3283.0,39396.0,0.0,False,False,False,FinTech,Pro,US,ads,too expensive
+C-7e1bbd,A-0a62f5,Company_381,2024-12-18,2024-12,budget,0.0,0.0,0.0,False,True,False,FinTech,,UK,partner,switched to competitor
+C-14ac13,A-68f37c,Company_202,2024-12-18,2024-12,features,796.0,9552.0,0.0,True,False,False,HealthTech,Enterprise,US,ads,too expensive
+C-151fb1,A-fd7ad3,Company_100,2024-12-19,2024-12,support,2388.0,28656.0,0.0,True,True,False,Cybersecurity,Enterprise,US,event,missing features
+C-54993f,A-c43359,Company_83,2024-12-19,2024-12,support,722.0,8664.0,8.92,False,False,False,FinTech,Basic,US,organic,missing features
+C-b37401,A-dfbd31,Company_190,2024-12-19,2024-12,unknown,0.0,0.0,0.0,False,False,False,DevTools,,UK,partner,too expensive
+C-17fb24,A-cc1d8d,Company_440,2024-12-19,2024-12,unknown,0.0,0.0,217.22,False,False,False,FinTech,,US,other,too expensive
+C-8153b7,A-7cfe77,Company_367,2024-12-19,2024-12,features,0.0,0.0,0.0,False,False,True,DevTools,,US,ads,missing features
+C-33fc6a,A-c16101,Company_139,2024-12-19,2024-12,features,0.0,0.0,0.0,False,False,True,EdTech,,IN,other,
+C-95a18e,A-241e75,Company_242,2024-12-19,2024-12,features,0.0,0.0,0.0,False,True,False,EdTech,,US,partner,switched to competitor
+C-326d32,A-34d880,Company_207,2024-12-20,2024-12,unknown,779.0,9348.0,10.4,False,False,False,Cybersecurity,Basic,AU,ads,missing features
+C-5f450a,A-c1e51e,Company_173,2024-12-20,2024-12,support,779.0,9348.0,0.0,False,False,False,FinTech,Basic,US,organic,switched to competitor
+C-28085c,A-4bfa33,Company_251,2024-12-21,2024-12,budget,441.0,5292.0,92.5,False,False,False,Cybersecurity,Pro,US,event,
+C-08d3b3,A-3f9cc0,Company_359,2024-12-21,2024-12,budget,0.0,0.0,0.0,True,False,False,HealthTech,,US,event,switched to competitor
+C-d716da,A-96bbc6,Company_342,2024-12-21,2024-12,budget,0.0,0.0,125.6,False,False,False,Cybersecurity,,US,organic,missing features
+C-70de89,A-039727,Company_107,2024-12-22,2024-12,pricing,4975.0,59700.0,46.49,False,False,False,EdTech,Enterprise,AU,organic,switched to competitor
+C-2cccb0,A-692f18,Company_195,2024-12-23,2024-12,support,5572.0,66864.0,0.0,False,True,False,EdTech,Enterprise,US,other,switched to competitor
+C-2c410a,A-712426,Company_155,2024-12-23,2024-12,features,735.0,8820.0,0.0,True,True,False,HealthTech,Pro,US,other,missing features
+C-26865a,A-854864,Company_38,2024-12-24,2024-12,support,380.0,4560.0,8.47,False,True,False,FinTech,Basic,IN,event,switched to competitor
+C-193426,A-7988d1,Company_90,2024-12-24,2024-12,unknown,627.0,7524.0,0.0,False,False,False,Cybersecurity,Basic,US,other,missing features
+C-366a49,A-0baac2,Company_264,2024-12-24,2024-12,unknown,2786.0,33432.0,68.65,False,False,False,FinTech,Enterprise,DE,organic,switched to competitor
+C-bd5b55,A-b07b56,Company_292,2024-12-24,2024-12,budget,0.0,0.0,0.0,False,False,False,DevTools,,US,event,switched to competitor
+C-775d4e,A-0651a4,Company_255,2024-12-25,2024-12,support,0.0,0.0,0.0,False,False,False,HealthTech,,FR,organic,too expensive
+C-83b55f,A-5790f4,Company_446,2024-12-25,2024-12,features,1592.0,19104.0,392.92,False,False,False,FinTech,Enterprise,UK,event,switched to competitor
+C-248550,A-2922b6,Company_70,2024-12-25,2024-12,competitor,735.0,8820.0,0.0,False,False,False,HealthTech,Pro,US,organic,missing features
+C-1cea52,A-310452,Company_321,2024-12-25,2024-12,budget,0.0,0.0,0.0,False,True,False,DevTools,,FR,other,
+C-7aa94d,A-038089,Company_156,2024-12-25,2024-12,features,0.0,0.0,19.34,False,False,False,DevTools,,FR,other,too expensive
+C-a860c5,A-5f7781,Company_483,2024-12-25,2024-12,pricing,0.0,0.0,0.0,False,False,False,DevTools,,US,other,
+C-450414,A-87aa7b,Company_433,2024-12-26,2024-12,budget,0.0,0.0,0.0,False,True,False,HealthTech,,US,organic,switched to competitor
+C-9c89ca,A-3a7284,Company_93,2024-12-26,2024-12,unknown,1617.0,19404.0,0.0,False,False,False,FinTech,Pro,US,organic,missing features
+C-1eead2,A-5790f4,Company_446,2024-12-26,2024-12,support,1592.0,19104.0,51.18,False,True,False,FinTech,Enterprise,UK,event,too expensive
+C-92da55,A-d26ab4,Company_497,2024-12-26,2024-12,pricing,882.0,10584.0,86.02,False,False,False,DevTools,Pro,UK,organic,too expensive
+C-aa3075,A-7dacce,Company_8,2024-12-27,2024-12,budget,0.0,0.0,0.0,False,False,False,Cybersecurity,,CA,event,missing features
+C-b3d895,A-0a62f5,Company_381,2024-12-27,2024-12,support,0.0,0.0,43.6,False,False,False,FinTech,,UK,partner,too expensive
+C-9fe257,A-157070,Company_85,2024-12-27,2024-12,features,722.0,8664.0,0.0,False,False,False,FinTech,Basic,US,ads,too expensive
+C-fba952,A-118d55,Company_65,2024-12-27,2024-12,pricing,5771.0,69252.0,0.0,False,False,False,Cybersecurity,Enterprise,US,organic,too expensive
+C-8fcdf5,A-310452,Company_321,2024-12-27,2024-12,budget,0.0,0.0,0.0,False,False,False,DevTools,,FR,other,too expensive
+C-a666a4,A-4bfa33,Company_251,2024-12-28,2024-12,unknown,441.0,5292.0,7.26,False,True,False,Cybersecurity,Pro,US,event,switched to competitor
+C-2cec7e,A-ce550d,Company_4,2024-12-28,2024-12,budget,21691.0,260292.0,0.0,False,True,False,HealthTech,Enterprise,US,event,too expensive
+C-3b7c60,A-0f6450,Company_400,2024-12-29,2024-12,competitor,0.0,0.0,0.0,False,False,False,FinTech,,US,other,missing features
+C-5f43c3,A-db5e9e,Company_442,2024-12-29,2024-12,pricing,3383.0,40596.0,0.0,False,False,False,DevTools,Enterprise,US,partner,missing features
+C-d7de9d,A-8b0451,Company_245,2024-12-29,2024-12,budget,8159.0,97908.0,0.0,False,False,False,FinTech,Enterprise,UK,event,too expensive
+C-2de339,A-e83938,Company_111,2024-12-29,2024-12,budget,0.0,0.0,13.5,False,False,False,DevTools,,UK,other,
+C-0d470e,A-7a0d69,Company_187,2024-12-29,2024-12,budget,0.0,0.0,0.0,False,True,False,DevTools,,DE,ads,
+C-97ab4b,A-82d8a6,Company_444,2024-12-29,2024-12,features,245.0,2940.0,0.0,False,False,False,Cybersecurity,Pro,UK,ads,switched to competitor
+C-486194,A-2ebb4b,Company_334,2024-12-29,2024-12,features,2009.0,24108.0,0.0,True,True,False,HealthTech,Pro,US,ads,missing features
+C-ddade1,A-463db0,Company_16,2024-12-30,2024-12,features,0.0,0.0,0.0,True,False,False,HealthTech,,US,partner,
+C-e4261a,A-417d2f,Company_285,2024-12-30,2024-12,budget,5174.0,62088.0,0.0,False,False,False,Cybersecurity,Enterprise,IN,partner,missing features
+C-23df1e,A-18793f,Company_488,2024-12-30,2024-12,support,2812.0,33744.0,25.41,False,True,False,EdTech,Basic,US,organic,
+C-ef2329,A-0f6450,Company_400,2024-12-30,2024-12,competitor,0.0,0.0,0.0,False,False,True,FinTech,,US,other,
+C-92f889,A-956988,Company_14,2024-12-30,2024-12,unknown,0.0,0.0,0.0,True,False,True,EdTech,,UK,ads,too expensive
+C-8d2855,A-8bde0c,Company_287,2024-12-30,2024-12,pricing,588.0,7056.0,0.0,False,False,False,DevTools,Pro,US,organic,
+C-e8f3f5,A-5790f4,Company_446,2024-12-31,2024-12,competitor,1592.0,19104.0,0.0,False,True,False,FinTech,Enterprise,UK,event,too expensive
+C-e20d30,A-fd7ad3,Company_100,2024-12-31,2024-12,unknown,2388.0,28656.0,0.0,False,True,False,Cybersecurity,Enterprise,US,event,
+C-bfcee5,A-8e47ca,Company_191,2024-12-31,2024-12,support,4975.0,59700.0,0.0,False,False,False,HealthTech,Enterprise,US,organic,missing features
+C-484fba,A-0a282f,Company_2,2024-12-31,2024-12,support,1194.0,14328.0,62.66,False,False,True,DevTools,Enterprise,US,organic,too expensive
+C-5328d6,A-0b0d6d,Company_267,2024-12-31,2024-12,competitor,2587.0,31044.0,0.0,False,False,False,DevTools,Enterprise,US,organic,

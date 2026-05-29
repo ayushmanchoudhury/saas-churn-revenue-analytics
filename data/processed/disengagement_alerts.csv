@@ -1,0 +1,391 @@
+account_id,account_name,plan_tier,industry,country,mrr_amount,last_usage_date,days_since_usage,total_events,unique_features,recent_events,prior_events,usage_trend_pct,error_rate_per_100,beta_events,avg_session_secs,alert_level,recommended_action,reference_date
+A-b20d99,Company_29,Basic,HealthTech,IN,3980,2024-09-23,99,33,22,0.0,4.0,-100.0,3.65,5,3188.3030303030305,Red,Immediate CSM call — schedule executive business review within 7 days.,2024-12-31
+A-149a69,Company_302,Basic,DevTools,US,646,2024-08-17,136,18,18,0.0,2.0,-100.0,4.33,1,3327.4444444444443,Red,Immediate CSM call — schedule executive business review within 7 days.,2024-12-31
+A-524364,Company_388,Enterprise,DevTools,FR,228,2024-09-23,99,26,18,0.0,2.0,-100.0,10.13,2,2791.1153846153848,Red,Immediate CSM call — schedule executive business review within 7 days.,2024-12-31
+A-d4e0d4,Company_403,Basic,FinTech,US,23283,2024-12-04,27,49,30,2.0,6.0,-66.7,6.76,6,2954.5102040816328,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-1f7acb,Company_281,Basic,FinTech,UK,12736,2024-12-13,18,53,26,3.0,11.0,-72.7,9.22,7,3095.622641509434,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-855a48,Company_389,Pro,EdTech,US,11940,2024-11-19,42,44,26,1.0,7.0,-85.7,3.57,7,3316.090909090909,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-b179bf,Company_348,Basic,Cybersecurity,IN,8557,2024-12-17,14,39,23,1.0,9.0,-88.9,4.52,5,2842.4358974358975,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-39ddf4,Company_435,Enterprise,EdTech,US,7960,2024-12-15,16,46,27,3.0,9.0,-66.7,7.91,6,3035.9565217391305,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-18793f,Company_488,Basic,EdTech,US,7252,2024-12-12,19,48,30,3.0,7.0,-57.1,4.12,4,3506.4583333333335,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-2d4502,Company_45,Basic,FinTech,IN,6766,2024-12-07,24,47,29,2.0,7.0,-71.4,4.09,7,2723.340425531915,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-118f1c,Company_492,Pro,Cybersecurity,US,6368,2024-10-05,87,38,22,1.0,4.0,-75.0,3.79,2,2547.7894736842104,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-3f9cc0,Company_359,Basic,HealthTech,US,5970,2024-12-20,11,42,25,2.0,13.0,-84.6,5.9,0,2960.0238095238096,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-fb186e,Company_131,Basic,EdTech,IN,5771,2024-10-28,64,20,15,2.0,3.0,-33.3,3.38,3,3608.5,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-e60f9d,Company_178,Basic,FinTech,US,5771,2024-10-29,63,62,30,5.0,10.0,-50.0,3.82,5,2557.8548387096776,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-6da850,Company_293,Pro,FinTech,IN,4975,2024-12-27,4,70,30,3.0,8.0,-62.5,7.56,8,2662.4285714285716,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-c16b88,Company_431,Enterprise,HealthTech,US,4577,2024-11-19,42,48,28,1.0,8.0,-87.5,5.25,6,3228.3125,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-66224b,Company_87,Pro,HealthTech,US,4508,2024-12-04,27,61,34,5.0,16.0,-68.8,4.63,10,3036.5409836065573,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-8e47ca,Company_191,Pro,HealthTech,US,3781,2024-12-04,27,46,29,3.0,9.0,-66.7,7.94,2,2902.108695652174,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-05d3b3,Company_213,Basic,DevTools,AU,3781,2024-12-18,13,64,32,6.0,13.0,-53.8,3.43,4,3021.296875,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-51ec1b,Company_247,Enterprise,DevTools,US,3383,2024-10-22,70,28,19,1.0,4.0,-75.0,4.24,3,3970.0714285714284,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-bb1486,Company_265,Basic,HealthTech,US,3283,2024-12-09,22,42,24,3.0,9.0,-66.7,8.89,5,2832.0238095238096,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-3d957b,Company_311,Pro,HealthTech,UK,2786,2024-10-20,72,15,13,1.0,0.0,100.0,9.09,3,2913.266666666667,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-0158bb,Company_461,Basic,FinTech,DE,2205,2024-12-28,3,36,19,3.0,7.0,-57.1,6.04,3,3390.3055555555557,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-65c341,Company_308,Pro,FinTech,US,2189,2024-12-25,6,38,25,1.0,4.0,-75.0,4.39,4,3870.2105263157896,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-9a532a,Company_333,Enterprise,HealthTech,US,2189,2024-10-21,71,18,16,2.0,4.0,-50.0,8.11,4,4199.722222222223,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-02cd81,Company_76,Basic,HealthTech,IN,2156,2024-12-26,5,72,31,7.0,15.0,-53.3,4.09,5,3045.8888888888887,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-993085,Company_258,Basic,HealthTech,US,1617,2024-12-20,11,70,33,6.0,13.0,-53.8,7.52,7,3085.9285714285716,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-d40bf7,Company_11,Basic,FinTech,IN,1121,2024-11-21,40,55,29,5.0,11.0,-54.5,3.91,5,2730.6545454545453,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-700ade,Company_472,Enterprise,Cybersecurity,UK,950,2024-10-12,80,29,20,2.0,3.0,-33.3,6.34,2,2944.1724137931033,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-e7beab,Company_458,Enterprise,EdTech,DE,931,2024-10-13,79,36,22,2.0,2.0,0.0,4.56,2,3640.9444444444443,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-6e7827,Company_372,Basic,DevTools,US,833,2024-12-21,10,41,24,4.0,9.0,-55.6,7.4,3,3007.487804878049,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-940b8b,Company_398,Basic,HealthTech,DE,833,2024-10-28,64,35,23,1.0,6.0,-83.3,8.84,3,3462.4,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-029f69,Company_129,Basic,Cybersecurity,CA,646,2024-12-31,0,84,37,4.0,11.0,-63.6,5.32,9,2872.3214285714284,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-1619f8,Company_183,Pro,DevTools,US,551,2024-12-07,24,42,27,4.0,9.0,-55.6,6.02,2,3399.690476190476,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-b7724f,Company_320,Basic,HealthTech,UK,551,2024-12-08,23,38,28,3.0,7.0,-57.1,4.21,2,2453.9736842105262,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-b54c01,Company_354,Enterprise,DevTools,US,551,2024-10-05,87,23,15,2.0,1.0,100.0,7.52,3,2824.913043478261,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-44dc83,Company_35,Basic,EdTech,FR,456,2024-10-09,83,24,16,1.0,3.0,-66.7,5.24,3,3379.9583333333335,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-0be015,Company_454,Pro,FinTech,US,456,2024-10-23,69,28,19,4.0,6.0,-33.3,4.38,3,3150.1785714285716,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-310452,Company_321,Enterprise,DevTools,FR,441,2024-11-25,36,25,20,2.0,6.0,-66.7,5.97,4,2623.24,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-560d27,Company_266,Pro,DevTools,US,437,2024-10-28,64,59,27,5.0,6.0,-16.7,6.47,6,3146.0338983050847,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-bb3bd4,Company_340,Basic,HealthTech,US,437,2024-12-12,19,30,18,1.0,5.0,-80.0,3.49,1,3120.3,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-9077b0,Company_41,Basic,HealthTech,US,398,2024-11-18,43,46,26,3.0,8.0,-62.5,6.29,5,3180.4565217391305,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-5f2961,Company_284,Basic,HealthTech,US,304,2024-11-04,57,36,22,1.0,3.0,-66.7,5.46,2,2861.75,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-e98302,Company_286,Enterprise,EdTech,US,304,2024-12-12,19,30,21,3.0,8.0,-62.5,6.59,3,2958.366666666667,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-c7e58b,Company_404,Pro,HealthTech,IN,304,2024-11-19,42,34,22,2.0,5.0,-60.0,5.25,1,3113.323529411765,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-b3fe05,Company_238,Pro,Cybersecurity,CA,285,2024-12-29,2,43,29,3.0,8.0,-62.5,4.11,8,3301.4418604651164,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-9f0b68,Company_489,Basic,EdTech,US,266,2024-12-27,4,70,36,4.0,12.0,-66.7,4.65,12,2773.1857142857143,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-712426,Company_155,Enterprise,HealthTech,US,247,2024-12-27,4,70,32,6.0,13.0,-53.8,4.45,6,3066.8714285714286,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-39b19f,Company_176,Enterprise,FinTech,US,247,2024-10-14,78,55,30,1.0,7.0,-85.7,6.98,5,2455.6545454545453,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-a6d261,Company_303,Pro,FinTech,CA,247,2024-12-30,1,63,36,4.0,11.0,-63.6,4.63,6,3003.7301587301586,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-1e6fc3,Company_434,Pro,EdTech,FR,199,2024-10-04,88,26,19,1.0,5.0,-80.0,7.79,1,3279.769230769231,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-c9bb3e,Company_336,Pro,EdTech,US,190,2024-11-01,60,46,27,2.0,6.0,-66.7,4.22,2,3720.717391304348,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-c42f1f,Company_21,Pro,HealthTech,US,152,2024-10-30,62,35,24,2.0,3.0,-33.3,5.93,5,2810.942857142857,Orange,Personalised outreach + offer product walkthrough / Q&A session.,2024-12-31
+A-56962b,Company_177,Enterprise,EdTech,UK,32437,2024-11-20,41,29,16,5.0,3.0,66.7,9.23,4,2825.655172413793,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-09316c,Company_341,Enterprise,FinTech,AU,13930,2024-12-27,4,54,28,5.0,7.0,-28.6,5.48,5,2767.796296296296,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-158f4e,Company_180,Enterprise,FinTech,IN,12139,2024-11-22,39,49,32,4.0,5.0,-20.0,6.4,3,2539.9591836734694,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-671f31,Company_137,Basic,DevTools,US,11741,2024-12-25,6,17,13,3.0,5.0,-40.0,9.58,0,2555.823529411765,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-8b0451,Company_245,Enterprise,FinTech,UK,8159,2024-12-31,0,60,32,6.0,9.0,-33.3,7.43,6,2965.5,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-82861f,Company_350,Basic,DevTools,UK,8159,2024-12-06,25,50,28,5.0,7.0,-28.6,9.31,4,2617.46,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-b44e3e,Company_383,Basic,Cybersecurity,UK,7960,2024-11-29,32,38,20,5.0,3.0,66.7,3.36,4,3024.0263157894738,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-cbbe12,Company_450,Enterprise,Cybersecurity,DE,7960,2024-12-02,29,22,14,2.0,3.0,-33.3,5.62,0,2271.9545454545455,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-956988,Company_14,Enterprise,EdTech,UK,6368,2024-12-24,7,70,32,7.0,14.0,-50.0,7.45,8,2474.7428571428572,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-d77f4c,Company_470,Pro,DevTools,US,5771,2024-12-20,11,62,31,5.0,8.0,-37.5,5.19,6,2936.2258064516127,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-ad64c6,Company_175,Pro,DevTools,UK,5572,2024-11-11,50,20,16,1.0,2.0,-50.0,8.37,2,3980.25,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-54ecc2,Company_289,Enterprise,Cybersecurity,US,5572,2024-12-09,22,56,28,5.0,7.0,-28.6,6.43,6,3276.75,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-00bed1,Company_306,Basic,Cybersecurity,US,5572,2024-12-14,17,51,32,5.0,10.0,-50.0,5.25,2,2818.3137254901962,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-ba6516,Company_154,Pro,FinTech,US,5373,2024-12-19,12,60,31,5.0,10.0,-50.0,4.98,8,3559.233333333333,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-297a2d,Company_448,Pro,HealthTech,UK,5373,2024-11-14,47,25,23,2.0,1.0,100.0,9.02,6,2816.48,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-474ad4,Company_261,Basic,EdTech,US,4776,2024-12-11,20,64,34,9.0,15.0,-40.0,7.44,6,2864.921875,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-157070,Company_85,Pro,FinTech,US,4577,2024-12-28,3,71,37,8.0,15.0,-46.7,3.74,7,2632.788732394366,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-034368,Company_353,Enterprise,EdTech,US,4577,2024-12-13,18,28,20,3.0,5.0,-40.0,9.43,4,2872.25,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-cc8c8f,Company_482,Enterprise,DevTools,US,4577,2024-11-21,40,28,20,3.0,3.0,0.0,6.72,1,2392.25,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-ac85cd,Company_485,Enterprise,EdTech,US,4165,2024-11-27,34,63,30,9.0,6.0,50.0,4.57,5,2793.6825396825398,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-186a44,Company_101,Enterprise,HealthTech,US,3980,2024-11-27,34,61,30,7.0,11.0,-36.4,4.07,7,3369.4918032786886,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-1986ca,Company_197,Pro,HealthTech,IN,3980,2024-11-23,38,37,26,4.0,4.0,0.0,6.35,5,2767.0810810810813,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-b48f73,Company_225,Pro,EdTech,AU,3920,2024-11-25,36,44,24,2.0,3.0,-33.3,5.58,3,2691.2727272727275,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-508199,Company_208,Basic,FinTech,AU,3781,2024-11-23,38,24,16,4.0,3.0,33.3,6.49,2,3349.5416666666665,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-484819,Company_109,Pro,HealthTech,US,3582,2024-12-21,10,33,22,2.0,4.0,-50.0,5.95,3,3517.4545454545455,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-5a3eb9,Company_283,Enterprise,DevTools,CA,3582,2024-12-11,20,69,34,5.0,9.0,-44.4,4.71,7,3143.1884057971015,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-a2485e,Company_467,Pro,FinTech,US,3383,2024-11-27,34,28,22,4.0,2.0,100.0,4.1,5,3665.964285714286,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-90a8c8,Company_249,Pro,FinTech,AU,2985,2024-12-27,4,41,23,4.0,6.0,-33.3,4.95,4,3109.4146341463415,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-b9f5b1,Company_494,Pro,Cybersecurity,US,2985,2024-11-29,32,30,21,4.0,3.0,33.3,3.91,3,3019.2,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-9bfc9f,Company_228,Pro,DevTools,CA,2940,2024-12-08,23,37,23,2.0,4.0,-50.0,4.79,4,2969.2432432432433,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-31ab9a,Company_460,Pro,FinTech,DE,2786,2024-12-01,30,34,19,3.0,6.0,-50.0,6.76,4,3821.0882352941176,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-4a4c2d,Company_473,Enterprise,DevTools,US,2646,2024-12-28,3,59,28,6.0,9.0,-33.3,6.3,1,2783.186440677966,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-df10db,Company_143,Enterprise,DevTools,US,2388,2024-12-24,7,64,31,8.0,13.0,-38.5,5.74,2,3359.0,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-331424,Company_246,Basic,DevTools,US,2189,2024-12-02,29,20,17,2.0,4.0,-50.0,4.21,3,3808.5,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-cdf020,Company_345,Pro,DevTools,AU,2156,2024-11-25,36,40,25,5.0,6.0,-16.7,4.75,4,2988.05,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-ad3abd,Company_410,Pro,FinTech,US,2156,2024-11-21,40,29,20,4.0,5.0,-20.0,3.72,1,3271.2413793103447,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-fdfc91,Company_414,Basic,Cybersecurity,US,2109,2024-11-19,42,56,32,2.0,4.0,-50.0,5.14,1,2823.9821428571427,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-779e4e,Company_193,Basic,HealthTech,US,1862,2024-12-20,11,44,28,4.0,6.0,-33.3,5.09,6,2523.590909090909,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-fe79a5,Company_81,Basic,HealthTech,IN,1791,2024-12-08,23,33,22,3.0,5.0,-40.0,5.07,2,2929.4545454545455,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-3a5ad8,Company_94,Enterprise,HealthTech,US,1791,2024-12-15,16,52,27,5.0,7.0,-28.6,4.55,7,2459.1923076923076,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-3cc791,Company_423,Enterprise,EdTech,US,1764,2024-11-25,36,46,28,4.0,3.0,33.3,6.71,5,3239.8260869565215,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-068fc6,Company_465,Enterprise,EdTech,US,1715,2024-12-29,2,59,32,6.0,9.0,-33.3,4.85,5,3204.0169491525426,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-52dd88,Company_127,Pro,Cybersecurity,US,1470,2024-11-22,39,50,28,5.0,7.0,-28.6,6.4,4,3616.46,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-53f4e3,Company_194,Enterprise,Cybersecurity,UK,1421,2024-12-20,11,44,29,5.0,8.0,-37.5,10.98,1,2898.3863636363635,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-5247b3,Company_375,Pro,FinTech,UK,1406,2024-12-06,25,60,32,6.0,10.0,-40.0,4.75,9,2953.5333333333333,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-9badbd,Company_63,Enterprise,Cybersecurity,DE,1393,2024-12-25,6,70,33,8.0,14.0,-42.9,6.17,8,3148.3142857142857,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-342303,Company_294,Pro,EdTech,US,1372,2024-11-26,35,15,12,2.0,3.0,-33.3,3.55,1,1543.2666666666667,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-e19ff6,Company_411,Enterprise,Cybersecurity,UK,1274,2024-12-16,15,45,26,4.0,8.0,-50.0,5.26,1,3218.7555555555555,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-9289f6,Company_104,Enterprise,EdTech,US,1225,2024-11-29,32,68,33,9.0,9.0,0.0,5.92,7,2946.6911764705883,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-4a267b,Company_451,Pro,FinTech,US,1225,2024-11-25,36,50,31,7.0,6.0,16.7,4.42,7,3019.68,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-bb1eaa,Company_468,Basic,Cybersecurity,US,1225,2024-11-16,45,17,15,3.0,1.0,200.0,4.27,2,2666.8823529411766,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-cc1d8d,Company_440,Pro,FinTech,US,1194,2024-12-15,16,63,33,7.0,10.0,-30.0,7.77,11,3243.8888888888887,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-1f0ac7,Company_3,Basic,HealthTech,UK,1176,2024-12-11,20,41,26,5.0,8.0,-37.5,5.5,5,2500.682926829268,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-2e3bad,Company_108,Pro,FinTech,CA,1159,2024-11-12,49,45,25,4.0,4.0,0.0,5.98,6,2749.733333333333,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-6843f2,Company_335,Enterprise,HealthTech,CA,1127,2024-11-26,35,46,24,5.0,4.0,25.0,3.53,3,2748.3478260869565,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-f25509,Company_92,Enterprise,EdTech,US,1083,2024-12-28,3,23,17,2.0,3.0,-33.3,6.55,3,3200.1304347826085,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-5f7781,Company_483,Pro,DevTools,US,1078,2024-12-25,6,18,16,2.0,4.0,-50.0,5.46,2,3861.3888888888887,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-b2af2e,Company_227,Enterprise,Cybersecurity,UK,1026,2024-11-11,50,18,14,3.0,1.0,200.0,6.32,4,3345.222222222222,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-533452,Company_279,Pro,DevTools,AU,988,2024-12-15,16,63,32,7.0,11.0,-36.4,7.39,10,2741.6825396825398,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-bbc346,Company_138,Enterprise,FinTech,US,980,2024-12-23,8,62,34,6.0,9.0,-33.3,5.69,6,2893.1612903225805,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-c7ffc2,Company_392,Pro,Cybersecurity,US,931,2024-12-30,1,62,30,6.0,9.0,-33.3,4.38,6,3241.2419354838707,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-2e4581,Company_0,Basic,EdTech,US,836,2024-12-10,21,55,27,6.0,11.0,-45.5,7.1,4,2769.8,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-075038,Company_397,Basic,HealthTech,UK,798,2024-12-21,10,70,32,9.0,16.0,-43.8,4.17,9,2838.9714285714285,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-68f37c,Company_202,Basic,HealthTech,US,796,2024-12-16,15,65,30,6.0,9.0,-33.3,6.41,6,3119.3230769230768,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-7f29a7,Company_386,Basic,Cybersecurity,UK,779,2024-12-14,17,62,32,5.0,8.0,-37.5,6.14,9,2858.2096774193546,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-dcc2f0,Company_309,Basic,FinTech,UK,608,2024-12-26,5,76,35,7.0,10.0,-30.0,3.12,8,3206.565789473684,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-f3ff05,Company_44,Enterprise,FinTech,IN,570,2024-12-31,0,66,28,5.0,10.0,-50.0,5.36,4,3186.7727272727275,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-fd7ad3,Company_100,Enterprise,Cybersecurity,US,551,2024-11-25,36,56,31,5.0,8.0,-37.5,7.41,9,3070.660714285714,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-f19b24,Company_462,Pro,Cybersecurity,US,551,2024-11-03,58,12,12,4.0,0.0,100.0,8.4,0,3834.3333333333335,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-78f02b,Company_329,Enterprise,HealthTech,US,539,2024-11-29,32,20,17,2.0,2.0,0.0,7.58,3,3117.45,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-039727,Company_107,Pro,EdTech,AU,475,2024-12-22,9,74,33,7.0,12.0,-41.7,4.17,3,3372.2297297297296,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-0a62f5,Company_381,Pro,FinTech,UK,475,2024-11-20,41,25,20,1.0,2.0,-50.0,2.87,2,2995.6,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-f6b2fb,Company_418,Basic,DevTools,AU,437,2024-12-24,7,55,29,5.0,7.0,-28.6,7.06,8,2880.2181818181816,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-6dee43,Company_478,Basic,FinTech,UK,437,2024-11-18,43,48,28,3.0,5.0,-40.0,2.39,2,2969.5,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-2f6a32,Company_160,Basic,HealthTech,US,361,2024-12-27,4,66,32,7.0,12.0,-41.7,7.03,6,3140.651515151515,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-a8b49c,Company_72,Basic,Cybersecurity,UK,343,2024-12-25,6,54,27,4.0,7.0,-42.9,7.89,1,3396.277777777778,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-c45b23,Company_75,Basic,FinTech,UK,343,2024-12-23,8,59,32,5.0,8.0,-37.5,5.16,10,3068.7457627118642,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-59f724,Company_432,Enterprise,HealthTech,US,342,2024-12-07,24,68,33,8.0,11.0,-27.3,6.75,6,3260.1617647058824,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-1b9609,Company_5,Enterprise,EdTech,IN,323,2024-11-20,41,47,28,5.0,9.0,-44.4,4.6,6,2990.2340425531916,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-a8d89d,Company_326,Pro,EdTech,US,323,2024-12-10,21,54,32,5.0,10.0,-50.0,4.72,5,3166.037037037037,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-296d7c,Company_182,Enterprise,DevTools,DE,294,2024-11-26,35,33,21,3.0,3.0,0.0,5.04,7,3780.3939393939395,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-8145a0,Company_33,Basic,Cybersecurity,AU,285,2024-12-26,5,64,32,7.0,11.0,-36.4,3.9,5,3127.765625,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-e1462e,Company_217,Basic,FinTech,UK,285,2024-11-10,51,35,26,3.0,5.0,-40.0,6.34,4,2802.7714285714287,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-019782,Company_142,Enterprise,DevTools,FR,266,2024-12-20,11,55,28,7.0,10.0,-30.0,5.34,3,2924.509090909091,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-dfbd31,Company_190,Enterprise,DevTools,UK,266,2024-12-14,17,54,27,5.0,10.0,-50.0,3.17,7,3375.425925925926,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-fda07f,Company_230,Basic,Cybersecurity,FR,266,2024-12-31,0,65,31,6.0,10.0,-40.0,5.73,4,3559.630769230769,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-6965e1,Company_379,Basic,DevTools,US,247,2024-12-28,3,59,27,4.0,8.0,-50.0,4.63,4,3189.0508474576272,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-de24d5,Company_231,Enterprise,DevTools,US,245,2024-11-22,39,53,29,6.0,8.0,-25.0,5.21,6,2646.5283018867926,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-bf7919,Company_426,Pro,HealthTech,US,228,2024-11-22,39,26,23,2.0,2.0,0.0,5.34,4,2979.153846153846,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-118d55,Company_65,Basic,Cybersecurity,US,152,2024-12-30,1,60,29,8.0,11.0,-27.3,5.51,5,2802.383333333333,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-e6afc1,Company_346,Pro,DevTools,US,98,2024-12-16,15,71,32,5.0,8.0,-37.5,4.42,6,2764.605633802817,Yellow,Automated nurture sequence + in-app re-engagement banner.,2024-12-31
+A-c70870,Company_253,Basic,Cybersecurity,US,33830,2024-12-31,0,34,23,7.0,2.0,250.0,5.39,4,3127.5882352941176,Green,No action — include in standard monthly health review.,2024-12-31
+A-1f0636,Company_368,Pro,EdTech,AU,20895,2024-12-29,2,68,32,11.0,7.0,57.1,4.38,4,3119.4117647058824,Green,No action — include in standard monthly health review.,2024-12-31
+A-5c046d,Company_130,Basic,EdTech,FR,18507,2024-12-17,14,46,27,4.0,4.0,0.0,4.84,5,2781.0,Green,No action — include in standard monthly health review.,2024-12-31
+A-7e0a10,Company_64,Enterprise,FinTech,US,13930,2024-12-14,17,50,34,8.0,5.0,60.0,6.85,5,3463.24,Green,No action — include in standard monthly health review.,2024-12-31
+A-afa505,Company_157,Basic,DevTools,US,13930,2024-12-30,1,51,33,9.0,5.0,80.0,5.52,8,3189.6666666666665,Green,No action — include in standard monthly health review.,2024-12-31
+A-c58f49,Company_480,Enterprise,EdTech,US,13930,2024-12-09,22,38,24,4.0,2.0,100.0,6.06,3,2856.315789473684,Green,No action — include in standard monthly health review.,2024-12-31
+A-7920cc,Company_412,Pro,Cybersecurity,FR,13731,2024-12-20,11,62,32,11.0,5.0,120.0,4.66,4,2863.0967741935483,Green,No action — include in standard monthly health review.,2024-12-31
+A-0651a4,Company_255,Pro,HealthTech,FR,12935,2024-12-16,15,69,34,12.0,4.0,200.0,5.25,8,2919.217391304348,Green,No action — include in standard monthly health review.,2024-12-31
+A-d792a6,Company_486,Enterprise,DevTools,US,12935,2024-12-31,0,68,32,9.0,10.0,-10.0,5.8,7,2991.1029411764707,Green,No action — include in standard monthly health review.,2024-12-31
+A-c37601,Company_48,Basic,EdTech,US,10746,2024-12-07,24,48,28,7.0,4.0,75.0,4.29,3,2746.5625,Green,No action — include in standard monthly health review.,2024-12-31
+A-9b9fe9,Company_71,Basic,EdTech,AU,9950,2024-12-15,16,58,30,10.0,10.0,0.0,3.69,3,3391.396551724138,Green,No action — include in standard monthly health review.,2024-12-31
+A-20736a,Company_271,Enterprise,EdTech,IN,9950,2024-12-29,2,42,22,3.0,2.0,50.0,5.12,5,2581.1428571428573,Green,No action — include in standard monthly health review.,2024-12-31
+A-883b7d,Company_313,Basic,Cybersecurity,IN,9950,2024-12-30,1,66,35,12.0,6.0,100.0,6.21,7,2871.4242424242425,Green,No action — include in standard monthly health review.,2024-12-31
+A-3793ee,Company_332,Enterprise,Cybersecurity,CA,9751,2024-12-19,12,38,25,5.0,5.0,0.0,3.12,1,2562.657894736842,Green,No action — include in standard monthly health review.,2024-12-31
+A-0cc442,Company_198,Basic,EdTech,US,8955,2024-12-20,11,77,34,9.0,10.0,-10.0,5.36,7,2996.87012987013,Green,No action — include in standard monthly health review.,2024-12-31
+A-f5641b,Company_382,Pro,EdTech,US,8955,2024-12-11,20,39,27,4.0,3.0,33.3,4.11,4,3632.025641025641,Green,No action — include in standard monthly health review.,2024-12-31
+A-716841,Company_437,Pro,FinTech,US,8955,2024-12-20,11,34,26,3.0,4.0,-25.0,3.78,1,3269.4411764705883,Green,No action — include in standard monthly health review.,2024-12-31
+A-e43bf7,Company_215,Pro,Cybersecurity,AU,8756,2024-12-08,23,40,26,4.0,2.0,100.0,9.43,2,2586.375,Green,No action — include in standard monthly health review.,2024-12-31
+A-e7a1e2,Company_295,Enterprise,Cybersecurity,US,8756,2024-12-21,10,68,36,10.0,7.0,42.9,5.12,3,3248.9411764705883,Green,No action — include in standard monthly health review.,2024-12-31
+A-91e948,Company_88,Basic,EdTech,AU,8159,2024-12-26,5,40,23,4.0,3.0,33.3,3.96,0,2881.5,Green,No action — include in standard monthly health review.,2024-12-31
+A-e4144b,Company_316,Pro,EdTech,UK,8159,2024-12-23,8,43,26,8.0,4.0,100.0,4.78,5,3102.2558139534885,Green,No action — include in standard monthly health review.,2024-12-31
+A-5fe118,Company_374,Enterprise,Cybersecurity,US,7761,2024-12-19,12,21,14,4.0,3.0,33.3,5.15,5,2852.4761904761904,Green,No action — include in standard monthly health review.,2024-12-31
+A-726cfa,Company_82,Pro,DevTools,US,7562,2024-12-26,5,98,40,12.0,11.0,9.1,4.53,15,2877.408163265306,Green,No action — include in standard monthly health review.,2024-12-31
+A-9174e0,Company_73,Basic,Cybersecurity,US,7363,2024-12-29,2,69,34,6.0,6.0,0.0,8.85,6,2987.5072463768115,Green,No action — include in standard monthly health review.,2024-12-31
+A-bd4708,Company_257,Pro,FinTech,US,7363,2024-12-30,1,64,33,9.0,12.0,-25.0,4.59,7,3154.640625,Green,No action — include in standard monthly health review.,2024-12-31
+A-de58ca,Company_212,Enterprise,HealthTech,DE,7164,2024-12-21,10,49,28,4.0,5.0,-20.0,6.53,7,2896.7755102040815,Green,No action — include in standard monthly health review.,2024-12-31
+A-86902e,Company_169,Enterprise,HealthTech,IN,6766,2024-12-12,19,63,32,11.0,8.0,37.5,5.73,6,3211.5714285714284,Green,No action — include in standard monthly health review.,2024-12-31
+A-0354fe,Company_380,Basic,Cybersecurity,US,6766,2024-12-31,0,45,28,6.0,2.0,200.0,6.48,3,3387.4444444444443,Green,No action — include in standard monthly health review.,2024-12-31
+A-3b5cd1,Company_49,Basic,FinTech,US,6368,2024-12-21,10,52,27,10.0,7.0,42.9,4.59,5,3422.269230769231,Green,No action — include in standard monthly health review.,2024-12-31
+A-94c3cd,Company_351,Enterprise,FinTech,CA,6368,2024-12-11,20,31,18,3.0,3.0,0.0,5.88,4,3361.1935483870966,Green,No action — include in standard monthly health review.,2024-12-31
+A-794a0b,Company_168,Basic,HealthTech,DE,6169,2024-12-20,11,38,28,8.0,7.0,14.3,8.93,1,2478.9473684210525,Green,No action — include in standard monthly health review.,2024-12-31
+A-37f969,Company_150,Enterprise,HealthTech,IN,5970,2024-12-25,6,32,25,3.0,4.0,-25.0,4.49,5,3370.375,Green,No action — include in standard monthly health review.,2024-12-31
+A-aa9511,Company_203,Pro,DevTools,US,5970,2024-12-31,0,65,33,11.0,5.0,120.0,5.6,5,2915.7846153846153,Green,No action — include in standard monthly health review.,2024-12-31
+A-c1e51e,Company_173,Basic,FinTech,US,5771,2024-12-25,6,50,28,5.0,4.0,25.0,6.95,7,3044.56,Green,No action — include in standard monthly health review.,2024-12-31
+A-202b67,Company_305,Pro,HealthTech,US,5771,2024-12-28,3,46,29,10.0,5.0,100.0,8.95,5,2402.478260869565,Green,No action — include in standard monthly health review.,2024-12-31
+A-f03140,Company_209,Pro,DevTools,IN,5373,2024-12-30,1,57,32,7.0,5.0,40.0,3.7,4,3455.5263157894738,Green,No action — include in standard monthly health review.,2024-12-31
+A-2446e3,Company_241,Pro,EdTech,IN,5373,2024-12-24,7,48,28,7.0,6.0,16.7,6.45,5,3146.6041666666665,Green,No action — include in standard monthly health review.,2024-12-31
+A-a0ca4e,Company_6,Pro,Cybersecurity,US,5174,2024-12-17,14,39,26,6.0,7.0,-14.3,3.75,3,2999.076923076923,Green,No action — include in standard monthly health review.,2024-12-31
+A-86fc1d,Company_328,Basic,DevTools,UK,5174,2024-12-30,1,37,26,6.0,3.0,100.0,7.16,3,3002.9189189189187,Green,No action — include in standard monthly health review.,2024-12-31
+A-96e141,Company_134,Basic,DevTools,UK,4975,2024-12-17,14,36,26,5.0,3.0,66.7,5.49,2,2266.3055555555557,Green,No action — include in standard monthly health review.,2024-12-31
+A-410e86,Company_210,Basic,FinTech,US,4776,2024-12-27,4,30,22,3.0,2.0,50.0,7.19,3,3581.4333333333334,Green,No action — include in standard monthly health review.,2024-12-31
+A-3b37d9,Company_384,Enterprise,FinTech,US,4577,2024-12-14,17,43,26,5.0,3.0,66.7,4.66,2,2979.5116279069766,Green,No action — include in standard monthly health review.,2024-12-31
+A-40906c,Company_235,Basic,EdTech,US,4508,2024-12-03,28,63,32,7.0,4.0,75.0,4.67,7,3337.190476190476,Green,No action — include in standard monthly health review.,2024-12-31
+A-832ec2,Company_19,Enterprise,FinTech,UK,4378,2024-12-23,8,49,31,8.0,8.0,0.0,4.89,6,3218.591836734694,Green,No action — include in standard monthly health review.,2024-12-31
+A-d42431,Company_378,Enterprise,FinTech,FR,4378,2024-12-06,25,47,26,5.0,5.0,0.0,7.44,6,2848.1702127659573,Green,No action — include in standard monthly health review.,2024-12-31
+A-5a215a,Company_358,Enterprise,EdTech,FR,4263,2024-12-24,7,80,32,10.0,7.0,42.9,8.8,8,3395.65,Green,No action — include in standard monthly health review.,2024-12-31
+A-8ae05d,Company_147,Enterprise,FinTech,IN,4214,2024-12-24,7,20,16,4.0,1.0,300.0,4.93,1,3872.3,Green,No action — include in standard monthly health review.,2024-12-31
+A-337bc1,Company_424,Pro,Cybersecurity,US,4214,2024-12-05,26,43,27,6.0,4.0,50.0,8.0,4,3281.7441860465115,Green,No action — include in standard monthly health review.,2024-12-31
+A-e40f45,Company_317,Pro,HealthTech,US,4179,2024-12-29,2,45,29,10.0,3.0,233.3,6.48,5,2732.311111111111,Green,No action — include in standard monthly health review.,2024-12-31
+A-55f257,Company_496,Basic,FinTech,US,4179,2024-12-31,0,53,31,11.0,5.0,120.0,5.25,6,2754.188679245283,Green,No action — include in standard monthly health review.,2024-12-31
+A-49b828,Company_391,Pro,FinTech,IN,3980,2024-12-21,10,65,29,7.0,5.0,40.0,6.55,10,2879.7384615384617,Green,No action — include in standard monthly health review.,2024-12-31
+A-19b2c8,Company_476,Pro,DevTools,IN,3980,2024-12-30,1,63,31,9.0,9.0,0.0,5.66,4,2990.4920634920636,Green,No action — include in standard monthly health review.,2024-12-31
+A-0aaf6e,Company_114,Enterprise,FinTech,US,3582,2024-12-23,8,57,25,9.0,6.0,50.0,6.51,6,3025.2982456140353,Green,No action — include in standard monthly health review.,2024-12-31
+A-fa2041,Company_211,Pro,HealthTech,US,3582,2024-12-26,5,61,34,9.0,4.0,125.0,6.16,6,2578.0819672131147,Green,No action — include in standard monthly health review.,2024-12-31
+A-9123ac,Company_219,Pro,Cybersecurity,DE,3582,2024-12-19,12,37,28,7.0,1.0,600.0,6.22,4,3243.6216216216217,Green,No action — include in standard monthly health review.,2024-12-31
+A-7f4db3,Company_441,Pro,FinTech,US,3582,2024-12-20,11,90,36,16.0,11.0,45.5,5.45,6,3088.8888888888887,Green,No action — include in standard monthly health review.,2024-12-31
+A-5b1bcd,Company_166,Pro,DevTools,US,3577,2024-12-31,0,86,34,11.0,11.0,0.0,6.21,6,2921.906976744186,Green,No action — include in standard monthly health review.,2024-12-31
+A-4bfa33,Company_251,Basic,Cybersecurity,US,3528,2024-12-26,5,36,23,8.0,4.0,100.0,5.17,6,2173.4444444444443,Green,No action — include in standard monthly health review.,2024-12-31
+A-7d514c,Company_119,Enterprise,HealthTech,DE,3383,2024-12-11,20,48,30,6.0,4.0,50.0,5.98,7,3056.3958333333335,Green,No action — include in standard monthly health review.,2024-12-31
+A-76fa4d,Company_226,Pro,HealthTech,US,3381,2024-12-03,28,36,21,6.0,3.0,100.0,5.88,4,3506.972222222222,Green,No action — include in standard monthly health review.,2024-12-31
+A-09540c,Company_239,Basic,Cybersecurity,CA,3283,2024-12-02,29,28,20,4.0,5.0,-20.0,5.39,3,3382.0,Green,No action — include in standard monthly health review.,2024-12-31
+A-45ce7a,Company_31,Enterprise,FinTech,US,3184,2024-12-24,7,39,21,3.0,4.0,-25.0,7.08,2,3204.5641025641025,Green,No action — include in standard monthly health review.,2024-12-31
+A-40a557,Company_86,Pro,Cybersecurity,AU,3184,2024-12-26,5,39,25,4.0,5.0,-20.0,4.23,3,2928.641025641026,Green,No action — include in standard monthly health review.,2024-12-31
+A-e2cd1b,Company_121,Enterprise,DevTools,US,3184,2024-12-25,6,49,29,7.0,6.0,16.7,3.87,7,2817.204081632653,Green,No action — include in standard monthly health review.,2024-12-31
+A-a1b80b,Company_184,Basic,HealthTech,US,3184,2024-12-27,4,72,33,15.0,6.0,150.0,6.41,5,3091.8055555555557,Green,No action — include in standard monthly health review.,2024-12-31
+A-22d9d2,Company_188,Pro,DevTools,FR,3184,2024-12-20,11,75,35,11.0,9.0,22.2,5.5,6,3195.72,Green,No action — include in standard monthly health review.,2024-12-31
+A-d3c88e,Company_490,Pro,DevTools,US,3184,2024-12-21,10,64,33,10.0,7.0,42.9,7.45,11,3195.046875,Green,No action — include in standard monthly health review.,2024-12-31
+A-7da956,Company_141,Pro,Cybersecurity,US,2985,2024-12-22,9,51,28,8.0,9.0,-11.1,6.45,4,2949.627450980392,Green,No action — include in standard monthly health review.,2024-12-31
+A-05f0e5,Company_40,Basic,FinTech,US,2842,2024-12-30,1,67,32,13.0,7.0,85.7,6.52,9,3091.283582089552,Green,No action — include in standard monthly health review.,2024-12-31
+A-fd9422,Company_263,Pro,Cybersecurity,US,2842,2024-12-30,1,44,27,8.0,10.0,-20.0,4.61,5,3257.1136363636365,Green,No action — include in standard monthly health review.,2024-12-31
+A-98a59a,Company_80,Enterprise,FinTech,UK,2744,2024-12-31,0,44,27,4.0,5.0,-20.0,4.62,8,2827.931818181818,Green,No action — include in standard monthly health review.,2024-12-31
+A-a865bd,Company_297,Pro,Cybersecurity,US,2744,2024-12-18,13,24,19,6.0,2.0,200.0,5.65,3,2505.0,Green,No action — include in standard monthly health review.,2024-12-31
+A-50bb9f,Company_373,Pro,Cybersecurity,US,2646,2024-12-23,8,24,18,2.0,1.0,100.0,5.43,5,4138.666666666667,Green,No action — include in standard monthly health review.,2024-12-31
+A-cc98bc,Company_469,Basic,DevTools,US,2646,2024-12-24,7,53,29,10.0,1.0,900.0,4.36,3,3027.735849056604,Green,No action — include in standard monthly health review.,2024-12-31
+A-94f8c9,Company_51,Basic,HealthTech,US,2587,2024-12-03,28,77,33,10.0,8.0,25.0,8.45,7,2650.961038961039,Green,No action — include in standard monthly health review.,2024-12-31
+A-016043,Company_405,Basic,EdTech,CA,2587,2024-12-31,0,47,26,4.0,5.0,-20.0,4.29,3,2810.1063829787236,Green,No action — include in standard monthly health review.,2024-12-31
+A-151c9a,Company_260,Enterprise,FinTech,US,2548,2024-12-29,2,34,28,6.0,4.0,50.0,3.83,1,3556.0882352941176,Green,No action — include in standard monthly health review.,2024-12-31
+A-87aa7b,Company_433,Pro,HealthTech,US,2499,2024-12-26,5,72,31,10.0,5.0,100.0,4.72,6,2924.2361111111113,Green,No action — include in standard monthly health review.,2024-12-31
+A-fabe19,Company_97,Enterprise,DevTools,UK,2388,2024-12-25,6,33,20,5.0,4.0,25.0,4.75,1,3423.212121212121,Green,No action — include in standard monthly health review.,2024-12-31
+A-8bde0c,Company_287,Basic,DevTools,US,2388,2024-12-06,25,80,34,6.0,5.0,20.0,5.56,6,3011.35,Green,No action — include in standard monthly health review.,2024-12-31
+A-faa28c,Company_91,Enterprise,HealthTech,US,2352,2024-12-28,3,59,25,8.0,3.0,166.7,4.1,5,2745.8813559322034,Green,No action — include in standard monthly health review.,2024-12-31
+A-10b8f2,Company_151,Basic,HealthTech,DE,2352,2024-12-26,5,56,29,9.0,10.0,-10.0,4.11,10,3092.5535714285716,Green,No action — include in standard monthly health review.,2024-12-31
+A-313be3,Company_136,Enterprise,EdTech,US,2303,2024-12-19,12,57,33,9.0,6.0,50.0,7.14,3,2886.754385964912,Green,No action — include in standard monthly health review.,2024-12-31
+A-bcf664,Company_248,Pro,DevTools,US,2303,2024-12-24,7,56,31,10.0,7.0,42.9,4.87,5,3248.5714285714284,Green,No action — include in standard monthly health review.,2024-12-31
+A-ed510f,Company_361,Basic,Cybersecurity,IN,2058,2024-12-17,14,49,27,9.0,4.0,125.0,5.68,5,3280.4897959183672,Green,No action — include in standard monthly health review.,2024-12-31
+A-1b7577,Company_39,Pro,Cybersecurity,US,2009,2024-12-20,11,62,33,9.0,9.0,0.0,5.1,4,3154.8064516129034,Green,No action — include in standard monthly health review.,2024-12-31
+A-2ebb4b,Company_334,Basic,HealthTech,US,2009,2024-12-15,16,50,27,7.0,3.0,133.3,6.76,7,2870.04,Green,No action — include in standard monthly health review.,2024-12-31
+A-e51ec7,Company_113,Enterprise,FinTech,CA,1990,2024-12-05,26,40,26,3.0,3.0,0.0,4.32,4,3168.625,Green,No action — include in standard monthly health review.,2024-12-31
+A-cd458b,Company_430,Basic,DevTools,US,1990,2024-12-31,0,84,34,11.0,10.0,10.0,5.21,2,3174.095238095238,Green,No action — include in standard monthly health review.,2024-12-31
+A-ae052e,Company_132,Basic,FinTech,CA,1911,2024-12-01,30,29,24,4.0,1.0,300.0,4.0,6,3047.689655172414,Green,No action — include in standard monthly health review.,2024-12-31
+A-ad296b,Company_112,Pro,DevTools,AU,1862,2024-12-14,17,31,24,4.0,3.0,33.3,4.08,2,3348.548387096774,Green,No action — include in standard monthly health review.,2024-12-31
+A-bece89,Company_128,Pro,Cybersecurity,IN,1862,2024-12-28,3,19,16,5.0,2.0,150.0,7.39,2,2532.2105263157896,Green,No action — include in standard monthly health review.,2024-12-31
+A-756192,Company_390,Basic,FinTech,IN,1862,2024-12-29,2,64,32,6.0,8.0,-25.0,6.97,3,2868.515625,Green,No action — include in standard monthly health review.,2024-12-31
+A-bad8c1,Company_34,Basic,FinTech,AU,1813,2024-12-24,7,37,29,4.0,3.0,33.3,2.86,6,3396.6216216216217,Green,No action — include in standard monthly health review.,2024-12-31
+A-e36807,Company_164,Pro,EdTech,AU,1791,2024-12-29,2,49,27,10.0,2.0,400.0,6.05,4,2874.469387755102,Green,No action — include in standard monthly health review.,2024-12-31
+A-625d0b,Company_290,Basic,EdTech,AU,1791,2024-12-09,22,54,32,8.0,7.0,14.3,7.18,6,2620.1666666666665,Green,No action — include in standard monthly health review.,2024-12-31
+A-f1f639,Company_296,Basic,EdTech,US,1791,2024-12-20,11,14,12,3.0,1.0,200.0,7.19,4,3078.3571428571427,Green,No action — include in standard monthly health review.,2024-12-31
+A-856b1e,Company_161,Basic,FinTech,US,1764,2024-12-07,24,23,17,5.0,4.0,25.0,10.43,4,2757.304347826087,Green,No action — include in standard monthly health review.,2024-12-31
+A-2bc93d,Company_43,Basic,HealthTech,US,1715,2024-12-07,24,67,33,8.0,10.0,-20.0,4.65,5,3219.9253731343283,Green,No action — include in standard monthly health review.,2024-12-31
+A-65a46c,Company_95,Pro,HealthTech,US,1715,2024-12-26,5,38,24,8.0,5.0,60.0,5.68,7,3032.0789473684213,Green,No action — include in standard monthly health review.,2024-12-31
+A-cab532,Company_218,Pro,DevTools,FR,1715,2024-12-30,1,101,38,13.0,14.0,-7.1,4.68,7,2709.29702970297,Green,No action — include in standard monthly health review.,2024-12-31
+A-396e5f,Company_30,Enterprise,Cybersecurity,CA,1666,2024-12-25,6,55,29,10.0,7.0,42.9,4.26,5,3189.581818181818,Green,No action — include in standard monthly health review.,2024-12-31
+A-7988d1,Company_90,Basic,Cybersecurity,US,1617,2024-12-23,8,46,31,10.0,6.0,66.7,6.24,7,3005.7608695652175,Green,No action — include in standard monthly health review.,2024-12-31
+A-b78bf8,Company_148,Pro,DevTools,US,1617,2024-12-06,25,42,24,4.0,5.0,-20.0,2.61,7,2947.6666666666665,Green,No action — include in standard monthly health review.,2024-12-31
+A-417d2f,Company_285,Pro,Cybersecurity,IN,1617,2024-12-11,20,71,37,8.0,8.0,0.0,4.29,8,2907.056338028169,Green,No action — include in standard monthly health review.,2024-12-31
+A-cb5333,Company_370,Pro,DevTools,US,1617,2024-12-21,10,82,36,10.0,10.0,0.0,4.27,8,3216.670731707317,Green,No action — include in standard monthly health review.,2024-12-31
+A-58b9ff,Company_425,Enterprise,DevTools,IN,1617,2024-12-19,12,65,28,8.0,10.0,-20.0,4.8,7,3088.107692307692,Green,No action — include in standard monthly health review.,2024-12-31
+A-e5d6ab,Company_7,Pro,EdTech,US,1568,2024-12-02,29,41,29,10.0,3.0,233.3,6.02,5,2719.6585365853657,Green,No action — include in standard monthly health review.,2024-12-31
+A-432483,Company_78,Pro,Cybersecurity,US,1519,2024-12-12,19,45,25,8.0,5.0,60.0,6.21,4,3365.777777777778,Green,No action — include in standard monthly health review.,2024-12-31
+A-3a7284,Company_93,Enterprise,FinTech,US,1519,2024-12-22,9,60,33,8.0,10.0,-20.0,4.93,9,3192.7,Green,No action — include in standard monthly health review.,2024-12-31
+A-e3bd71,Company_347,Basic,Cybersecurity,US,1519,2024-12-20,11,61,32,11.0,7.0,57.1,4.23,3,3065.967213114754,Green,No action — include in standard monthly health review.,2024-12-31
+A-462d45,Company_13,Enterprise,Cybersecurity,US,1470,2024-12-16,15,69,34,6.0,8.0,-25.0,4.05,8,2312.478260869565,Green,No action — include in standard monthly health review.,2024-12-31
+A-ce66f8,Company_17,Pro,EdTech,CA,1421,2024-12-31,0,46,29,7.0,2.0,250.0,3.85,6,2903.4565217391305,Green,No action — include in standard monthly health review.,2024-12-31
+A-9f9299,Company_133,Enterprise,FinTech,US,1372,2024-12-26,5,85,37,17.0,18.0,-5.6,6.51,10,3040.764705882353,Green,No action — include in standard monthly health review.,2024-12-31
+A-4ef964,Company_262,Pro,HealthTech,US,1372,2024-12-23,8,49,31,14.0,5.0,180.0,6.78,6,3074.7551020408164,Green,No action — include in standard monthly health review.,2024-12-31
+A-bb2f49,Company_356,Pro,Cybersecurity,US,1372,2024-12-30,1,60,31,6.0,5.0,20.0,6.8,2,3167.8333333333335,Green,No action — include in standard monthly health review.,2024-12-31
+A-751c58,Company_393,Basic,FinTech,UK,1349,2024-12-29,2,53,31,8.0,8.0,0.0,2.09,3,3385.0,Green,No action — include in standard monthly health review.,2024-12-31
+A-fa3095,Company_174,Basic,FinTech,US,1330,2024-12-15,16,59,31,9.0,8.0,12.5,7.0,5,3425.423728813559,Green,No action — include in standard monthly health review.,2024-12-31
+A-7cfe77,Company_367,Pro,DevTools,US,1311,2024-12-31,0,19,16,2.0,2.0,0.0,5.37,1,3030.6315789473683,Green,No action — include in standard monthly health review.,2024-12-31
+A-67be94,Company_276,Enterprise,EdTech,US,1274,2024-12-18,13,42,26,7.0,7.0,0.0,4.09,3,3028.5,Green,No action — include in standard monthly health review.,2024-12-31
+A-e08cd3,Company_475,Pro,FinTech,US,1273,2024-12-30,1,43,30,8.0,0.0,100.0,4.86,7,3210.7906976744184,Green,No action — include in standard monthly health review.,2024-12-31
+A-92a3af,Company_259,Enterprise,Cybersecurity,IN,1225,2024-12-18,13,67,35,11.0,8.0,37.5,7.7,8,3256.5522388059703,Green,No action — include in standard monthly health review.,2024-12-31
+A-cb6cc6,Company_419,Basic,DevTools,US,1225,2024-12-21,10,35,21,5.0,5.0,0.0,8.28,0,2906.2571428571428,Green,No action — include in standard monthly health review.,2024-12-31
+A-d62e02,Company_420,Pro,Cybersecurity,US,1194,2024-12-22,9,34,25,8.0,2.0,300.0,6.69,4,3728.1470588235293,Green,No action — include in standard monthly health review.,2024-12-31
+A-7c83a1,Company_447,Pro,Cybersecurity,US,1176,2024-12-31,0,62,29,8.0,6.0,33.3,3.64,4,3282.4032258064517,Green,No action — include in standard monthly health review.,2024-12-31
+A-7c6b6b,Company_223,Basic,FinTech,US,1127,2024-12-07,24,35,22,4.0,3.0,33.3,7.72,5,2356.3142857142857,Green,No action — include in standard monthly health review.,2024-12-31
+A-9affe6,Company_401,Pro,Cybersecurity,US,1127,2024-12-31,0,47,26,6.0,4.0,50.0,3.38,3,3081.978723404255,Green,No action — include in standard monthly health review.,2024-12-31
+A-af0cd2,Company_204,Enterprise,Cybersecurity,IN,1083,2024-12-19,12,70,31,13.0,3.0,333.3,4.8,8,3219.5142857142855,Green,No action — include in standard monthly health review.,2024-12-31
+A-02fac6,Company_52,Pro,FinTech,US,1078,2024-12-27,4,53,32,12.0,4.0,200.0,6.61,5,3204.7924528301887,Green,No action — include in standard monthly health review.,2024-12-31
+A-5b051a,Company_181,Enterprise,Cybersecurity,US,1078,2024-12-07,24,16,14,4.0,2.0,100.0,9.94,3,2804.0,Green,No action — include in standard monthly health review.,2024-12-31
+A-5ed98d,Company_479,Basic,DevTools,US,1026,2024-12-15,16,32,23,9.0,1.0,800.0,5.77,2,2822.3125,Green,No action — include in standard monthly health review.,2024-12-31
+A-adc1f3,Company_98,Pro,Cybersecurity,US,995,2024-12-22,9,36,24,6.0,2.0,200.0,7.78,5,3337.027777777778,Green,No action — include in standard monthly health review.,2024-12-31
+A-34d880,Company_207,Enterprise,Cybersecurity,AU,995,2024-12-13,18,47,29,6.0,5.0,20.0,8.44,3,3072.851063829787,Green,No action — include in standard monthly health review.,2024-12-31
+A-81edc3,Company_236,Basic,Cybersecurity,IN,995,2024-12-29,2,74,33,13.0,6.0,116.7,5.36,11,3311.891891891892,Green,No action — include in standard monthly health review.,2024-12-31
+A-854864,Company_38,Enterprise,FinTech,IN,980,2024-12-15,16,24,17,3.0,3.0,0.0,4.03,4,3063.2083333333335,Green,No action — include in standard monthly health review.,2024-12-31
+A-2922b6,Company_70,Basic,HealthTech,US,980,2024-12-18,13,37,27,7.0,3.0,133.3,3.31,2,3168.5675675675675,Green,No action — include in standard monthly health review.,2024-12-31
+A-bd4513,Company_205,Enterprise,DevTools,AU,950,2024-12-29,2,51,28,8.0,8.0,0.0,6.71,4,3089.156862745098,Green,No action — include in standard monthly health review.,2024-12-31
+A-d49cc5,Company_275,Basic,Cybersecurity,FR,950,2024-12-28,3,41,27,5.0,1.0,400.0,7.8,5,3486.170731707317,Green,No action — include in standard monthly health review.,2024-12-31
+A-7c5768,Company_407,Enterprise,HealthTech,UK,950,2024-12-02,29,46,27,5.0,3.0,66.7,6.72,4,3092.9565217391305,Green,No action — include in standard monthly health review.,2024-12-31
+A-1e1b80,Company_416,Enterprise,FinTech,CA,950,2024-12-18,13,68,34,9.0,8.0,12.5,6.89,2,3078.1617647058824,Green,No action — include in standard monthly health review.,2024-12-31
+A-00cac8,Company_26,Enterprise,HealthTech,AU,931,2024-12-24,7,58,30,4.0,4.0,0.0,5.15,7,2954.5862068965516,Green,No action — include in standard monthly health review.,2024-12-31
+A-0532a9,Company_170,Pro,FinTech,IN,931,2024-12-25,6,54,30,9.0,10.0,-10.0,5.78,7,2922.074074074074,Green,No action — include in standard monthly health review.,2024-12-31
+A-443f6f,Company_304,Basic,Cybersecurity,US,931,2024-12-26,5,56,31,8.0,5.0,60.0,5.31,4,2824.089285714286,Green,No action — include in standard monthly health review.,2024-12-31
+A-5c9849,Company_362,Basic,EdTech,IN,931,2024-12-18,13,46,30,2.0,1.0,100.0,4.86,2,3293.108695652174,Green,No action — include in standard monthly health review.,2024-12-31
+A-970c97,Company_477,Enterprise,HealthTech,DE,931,2024-12-30,1,44,26,7.0,2.0,250.0,5.41,2,3039.3636363636365,Green,No action — include in standard monthly health review.,2024-12-31
+A-328bd0,Company_237,Enterprise,HealthTech,AU,882,2024-12-24,7,61,30,9.0,7.0,28.6,8.63,5,2659.1803278688526,Green,No action — include in standard monthly health review.,2024-12-31
+A-d4ac0e,Company_364,Basic,DevTools,UK,882,2024-12-26,5,80,38,11.0,6.0,83.3,6.68,9,3070.2375,Green,No action — include in standard monthly health review.,2024-12-31
+A-712533,Company_498,Pro,EdTech,US,882,2024-12-12,19,55,32,9.0,4.0,125.0,6.13,4,3273.7454545454543,Green,No action — include in standard monthly health review.,2024-12-31
+A-bcbe98,Company_452,Enterprise,Cybersecurity,US,874,2024-12-14,17,65,34,13.0,8.0,62.5,6.77,12,2671.0615384615385,Green,No action — include in standard monthly health review.,2024-12-31
+A-d27f50,Company_163,Enterprise,Cybersecurity,UK,836,2024-12-19,12,50,29,7.0,2.0,250.0,6.44,4,3402.02,Green,No action — include in standard monthly health review.,2024-12-31
+A-e888d1,Company_102,Pro,Cybersecurity,US,833,2024-12-19,12,52,31,6.0,8.0,-25.0,6.52,5,3040.1346153846152,Green,No action — include in standard monthly health review.,2024-12-31
+A-2edab2,Company_301,Enterprise,HealthTech,US,833,2024-12-22,9,47,28,6.0,5.0,20.0,5.34,5,3421.3617021276596,Green,No action — include in standard monthly health review.,2024-12-31
+A-526d93,Company_66,Basic,HealthTech,FR,817,2024-12-22,9,56,28,9.0,5.0,80.0,7.96,5,2843.089285714286,Green,No action — include in standard monthly health review.,2024-12-31
+A-922109,Company_243,Pro,Cybersecurity,US,796,2024-12-21,10,79,35,9.0,11.0,-18.2,4.15,4,3474.227848101266,Green,No action — include in standard monthly health review.,2024-12-31
+A-378b99,Company_60,Pro,EdTech,UK,784,2024-12-31,0,58,33,8.0,5.0,60.0,6.73,5,3233.189655172414,Green,No action — include in standard monthly health review.,2024-12-31
+A-f97b9a,Company_159,Pro,FinTech,US,784,2024-12-29,2,56,29,9.0,6.0,50.0,5.88,6,3093.589285714286,Green,No action — include in standard monthly health review.,2024-12-31
+A-6f8ad2,Company_57,Basic,EdTech,IN,779,2024-12-31,0,88,38,12.0,16.0,-25.0,6.39,13,2971.465909090909,Green,No action — include in standard monthly health review.,2024-12-31
+A-94d3da,Company_61,Basic,HealthTech,US,779,2024-12-19,12,48,29,5.0,3.0,66.7,5.39,5,3126.0625,Green,No action — include in standard monthly health review.,2024-12-31
+A-96bbc6,Company_342,Enterprise,Cybersecurity,US,741,2024-12-26,5,49,30,13.0,5.0,160.0,5.19,5,3118.4897959183672,Green,No action — include in standard monthly health review.,2024-12-31
+A-463db0,Company_16,Basic,HealthTech,US,735,2024-12-27,4,37,25,6.0,6.0,0.0,3.54,3,2871.864864864865,Green,No action — include in standard monthly health review.,2024-12-31
+A-71615e,Company_167,Basic,EdTech,US,735,2024-12-22,9,62,29,9.0,11.0,-18.2,6.61,4,3141.9193548387098,Green,No action — include in standard monthly health review.,2024-12-31
+A-558c72,Company_438,Basic,FinTech,US,735,2024-12-14,17,30,19,5.0,3.0,66.7,5.41,4,2784.5666666666666,Green,No action — include in standard monthly health review.,2024-12-31
+A-c43359,Company_83,Pro,FinTech,US,722,2024-12-29,2,47,28,8.0,2.0,300.0,6.94,5,3128.744680851064,Green,No action — include in standard monthly health review.,2024-12-31
+A-c62e55,Company_315,Basic,EdTech,US,686,2024-12-12,19,32,24,5.0,2.0,150.0,3.86,6,2720.15625,Green,No action — include in standard monthly health review.,2024-12-31
+A-a09355,Company_459,Basic,FinTech,US,686,2024-12-31,0,78,33,11.0,6.0,83.3,5.96,8,2782.871794871795,Green,No action — include in standard monthly health review.,2024-12-31
+A-bc4d48,Company_343,Pro,EdTech,US,665,2024-12-23,8,32,24,3.0,3.0,0.0,2.8,1,2793.46875,Green,No action — include in standard monthly health review.,2024-12-31
+A-c16cf7,Company_377,Pro,EdTech,US,665,2024-12-28,3,58,33,7.0,8.0,-12.5,4.51,8,2497.344827586207,Green,No action — include in standard monthly health review.,2024-12-31
+A-104f1a,Company_89,Pro,Cybersecurity,US,646,2024-12-15,16,44,28,7.0,3.0,133.3,5.02,2,3567.0227272727275,Green,No action — include in standard monthly health review.,2024-12-31
+A-9f2731,Company_24,Enterprise,FinTech,IN,637,2024-12-19,12,32,23,7.0,4.0,75.0,6.17,2,3066.03125,Green,No action — include in standard monthly health review.,2024-12-31
+A-eb7c38,Company_47,Enterprise,DevTools,AU,627,2024-12-15,16,70,33,9.0,11.0,-18.2,3.9,6,2913.5142857142855,Green,No action — include in standard monthly health review.,2024-12-31
+A-e351e1,Company_62,Enterprise,EdTech,US,627,2024-12-14,17,29,18,6.0,5.0,20.0,7.46,3,3532.8275862068967,Green,No action — include in standard monthly health review.,2024-12-31
+A-5790f4,Company_446,Pro,FinTech,UK,627,2024-12-09,22,35,25,4.0,4.0,0.0,8.1,2,2739.657142857143,Green,No action — include in standard monthly health review.,2024-12-31
+A-acb7f7,Company_330,Basic,EdTech,US,608,2024-12-29,2,62,33,12.0,8.0,50.0,5.88,10,2848.8387096774195,Green,No action — include in standard monthly health review.,2024-12-31
+A-a45270,Company_37,Enterprise,HealthTech,US,597,2024-12-25,6,71,35,5.0,5.0,0.0,7.23,4,3134.957746478873,Green,No action — include in standard monthly health review.,2024-12-31
+A-df1e44,Company_323,Enterprise,Cybersecurity,UK,588,2024-12-09,22,42,25,6.0,5.0,20.0,3.33,5,2915.0476190476193,Green,No action — include in standard monthly health review.,2024-12-31
+A-db5e9e,Company_442,Basic,DevTools,US,588,2024-12-31,0,57,29,6.0,7.0,-14.3,4.61,7,2997.4561403508774,Green,No action — include in standard monthly health review.,2024-12-31
+A-b7ef83,Company_474,Pro,Cybersecurity,UK,588,2024-12-25,6,72,34,9.0,7.0,28.6,5.28,8,3010.7916666666665,Green,No action — include in standard monthly health review.,2024-12-31
+A-ee42db,Company_77,Enterprise,EdTech,DE,570,2024-12-26,5,54,31,11.0,4.0,175.0,6.46,6,2794.0,Green,No action — include in standard monthly health review.,2024-12-31
+A-f9cc74,Company_360,Enterprise,DevTools,FR,570,2024-12-31,0,50,30,7.0,6.0,16.7,4.55,7,2616.52,Green,No action — include in standard monthly health review.,2024-12-31
+A-a33200,Company_352,Basic,HealthTech,US,551,2024-12-11,20,55,33,5.0,4.0,25.0,5.03,5,2745.4,Green,No action — include in standard monthly health review.,2024-12-31
+A-2789e3,Company_268,Enterprise,FinTech,US,539,2024-12-31,0,65,33,11.0,6.0,83.3,6.62,6,3167.3384615384616,Green,No action — include in standard monthly health review.,2024-12-31
+A-ac14bb,Company_15,Enterprise,FinTech,US,532,2024-12-18,13,54,31,5.0,6.0,-16.7,7.91,7,3163.4444444444443,Green,No action — include in standard monthly health review.,2024-12-31
+A-684255,Company_20,Enterprise,FinTech,US,532,2024-12-08,23,66,34,8.0,8.0,0.0,6.74,15,2906.8030303030305,Green,No action — include in standard monthly health review.,2024-12-31
+A-702032,Company_186,Pro,HealthTech,US,532,2024-12-02,29,26,19,3.0,4.0,-25.0,5.26,1,3529.846153846154,Green,No action — include in standard monthly health review.,2024-12-31
+A-54d94a,Company_385,Basic,Cybersecurity,IN,513,2024-12-30,1,59,30,7.0,9.0,-22.2,4.81,7,2951.898305084746,Green,No action — include in standard monthly health review.,2024-12-31
+A-eb7fac,Company_28,Enterprise,DevTools,US,494,2024-12-19,12,53,27,6.0,7.0,-14.3,8.18,6,3504.3207547169814,Green,No action — include in standard monthly health review.,2024-12-31
+A-6a4e2d,Company_46,Pro,EdTech,UK,494,2024-12-24,7,59,27,9.0,4.0,125.0,5.19,3,2928.2033898305085,Green,No action — include in standard monthly health review.,2024-12-31
+A-c1dfe1,Company_53,Pro,DevTools,DE,494,2024-12-23,8,39,24,4.0,3.0,33.3,8.0,4,3274.025641025641,Green,No action — include in standard monthly health review.,2024-12-31
+A-96215d,Company_318,Enterprise,FinTech,US,490,2024-12-06,25,32,20,4.0,5.0,-20.0,6.05,5,3263.8125,Green,No action — include in standard monthly health review.,2024-12-31
+A-eb1312,Company_322,Pro,FinTech,US,475,2024-12-18,13,65,31,10.0,8.0,25.0,5.73,4,2893.0307692307692,Green,No action — include in standard monthly health review.,2024-12-31
+A-1b707d,Company_56,Enterprise,Cybersecurity,US,456,2024-12-13,18,38,27,8.0,7.0,14.3,3.01,3,2906.7368421052633,Green,No action — include in standard monthly health review.,2024-12-31
+A-4f18f0,Company_145,Pro,DevTools,CA,456,2024-12-22,9,57,33,4.0,4.0,0.0,4.6,6,2948.2631578947367,Green,No action — include in standard monthly health review.,2024-12-31
+A-65aeb5,Company_120,Pro,DevTools,US,441,2024-12-11,20,55,30,6.0,8.0,-25.0,7.5,3,2691.5272727272727,Green,No action — include in standard monthly health review.,2024-12-31
+A-f45426,Company_172,Basic,HealthTech,US,441,2024-12-26,5,61,33,12.0,8.0,50.0,7.85,5,3141.8196721311474,Green,No action — include in standard monthly health review.,2024-12-31
+A-f44180,Company_376,Pro,Cybersecurity,UK,441,2024-12-15,16,52,27,8.0,6.0,33.3,4.23,10,3156.173076923077,Green,No action — include in standard monthly health review.,2024-12-31
+A-39868b,Company_422,Pro,FinTech,AU,441,2024-12-14,17,28,22,6.0,5.0,20.0,6.89,5,3796.1428571428573,Green,No action — include in standard monthly health review.,2024-12-31
+A-c37cab,Company_278,Pro,Cybersecurity,UK,437,2024-12-30,1,70,32,11.0,10.0,10.0,5.65,14,2904.4142857142856,Green,No action — include in standard monthly health review.,2024-12-31
+A-4e631b,Company_298,Enterprise,FinTech,US,418,2024-12-19,12,49,32,8.0,5.0,60.0,5.78,4,3156.4897959183672,Green,No action — include in standard monthly health review.,2024-12-31
+A-80eeb6,Company_402,Enterprise,Cybersecurity,UK,418,2024-12-23,8,76,38,15.0,5.0,200.0,5.93,9,2919.7894736842104,Green,No action — include in standard monthly health review.,2024-12-31
+A-bbe56f,Company_406,Enterprise,HealthTech,US,418,2024-12-02,29,22,13,3.0,2.0,50.0,3.45,4,2754.7272727272725,Green,No action — include in standard monthly health review.,2024-12-31
+A-ff3c73,Company_244,Pro,HealthTech,AU,399,2024-12-28,3,40,29,6.0,3.0,100.0,5.64,5,3599.725,Green,No action — include in standard monthly health review.,2024-12-31
+A-dcc3f1,Company_314,Pro,HealthTech,US,399,2024-12-24,7,48,31,7.0,4.0,75.0,6.4,6,2874.125,Green,No action — include in standard monthly health review.,2024-12-31
+A-dec005,Company_445,Pro,HealthTech,US,399,2024-12-27,4,51,31,9.0,6.0,50.0,9.26,6,2847.3137254901962,Green,No action — include in standard monthly health review.,2024-12-31
+A-ac9111,Company_487,Pro,HealthTech,US,399,2024-12-27,4,83,36,11.0,7.0,57.1,5.69,10,3064.2168674698796,Green,No action — include in standard monthly health review.,2024-12-31
+A-544d0a,Company_153,Basic,DevTools,US,398,2024-12-18,13,47,27,9.0,4.0,125.0,4.31,7,3251.6170212765956,Green,No action — include in standard monthly health review.,2024-12-31
+A-2b9d3e,Company_319,Enterprise,EdTech,US,398,2024-12-17,14,45,26,6.0,3.0,100.0,4.28,5,3168.6444444444446,Green,No action — include in standard monthly health review.,2024-12-31
+A-a1bbb6,Company_74,Basic,DevTools,CA,392,2024-12-30,1,37,23,5.0,2.0,150.0,5.46,7,3201.7567567567567,Green,No action — include in standard monthly health review.,2024-12-31
+A-054577,Company_455,Basic,EdTech,UK,392,2024-12-31,0,85,36,9.0,2.0,350.0,6.24,10,2585.258823529412,Green,No action — include in standard monthly health review.,2024-12-31
+A-4d1e75,Company_58,Basic,DevTools,US,380,2024-12-15,16,51,28,6.0,7.0,-14.3,5.24,5,2904.0392156862745,Green,No action — include in standard monthly health review.,2024-12-31
+A-42b791,Company_464,Pro,FinTech,AU,380,2024-12-20,11,32,19,5.0,3.0,66.7,1.92,2,2646.65625,Green,No action — include in standard monthly health review.,2024-12-31
+A-8ae3fc,Company_495,Pro,DevTools,CA,380,2024-12-24,7,39,26,6.0,4.0,50.0,7.46,5,3339.5384615384614,Green,No action — include in standard monthly health review.,2024-12-31
+A-f92792,Company_67,Pro,FinTech,US,361,2024-12-27,4,53,32,6.0,3.0,100.0,5.87,6,2813.6603773584907,Green,No action — include in standard monthly health review.,2024-12-31
+A-dbc825,Company_252,Enterprise,EdTech,FR,361,2024-12-30,1,72,34,11.0,13.0,-15.4,7.95,8,2955.5694444444443,Green,No action — include in standard monthly health review.,2024-12-31
+A-c16101,Company_139,Basic,EdTech,IN,343,2024-12-20,11,55,31,10.0,7.0,42.9,5.17,9,3381.5272727272727,Green,No action — include in standard monthly health review.,2024-12-31
+A-b9eed8,Company_189,Basic,Cybersecurity,US,342,2024-12-30,1,61,29,8.0,6.0,33.3,8.83,9,2761.8688524590166,Green,No action — include in standard monthly health review.,2024-12-31
+A-a7bd4b,Company_363,Enterprise,Cybersecurity,US,342,2024-12-28,3,55,29,7.0,9.0,-22.2,6.42,5,3032.2181818181816,Green,No action — include in standard monthly health review.,2024-12-31
+A-86cdb4,Company_250,Basic,DevTools,DE,323,2024-12-08,23,49,27,11.0,4.0,175.0,4.88,6,3412.7755102040815,Green,No action — include in standard monthly health review.,2024-12-31
+A-427b69,Company_453,Basic,FinTech,US,323,2024-12-27,4,70,32,9.0,7.0,28.6,5.16,11,3082.9142857142856,Green,No action — include in standard monthly health review.,2024-12-31
+A-0b0d6d,Company_267,Pro,DevTools,US,294,2024-12-26,5,62,32,7.0,9.0,-22.2,8.25,9,2619.532258064516,Green,No action — include in standard monthly health review.,2024-12-31
+A-4e0e85,Company_409,Enterprise,DevTools,US,294,2024-12-28,3,31,20,7.0,1.0,600.0,3.12,2,2594.1612903225805,Green,No action — include in standard monthly health review.,2024-12-31
+A-309e54,Company_371,Pro,DevTools,US,285,2024-12-17,14,52,28,7.0,3.0,133.3,4.72,3,3234.596153846154,Green,No action — include in standard monthly health review.,2024-12-31
+A-17939a,Company_162,Basic,HealthTech,US,266,2024-12-04,27,47,25,4.0,5.0,-20.0,9.77,5,2589.8936170212764,Green,No action — include in standard monthly health review.,2024-12-31
+A-6e08f3,Company_220,Basic,Cybersecurity,US,247,2024-12-28,3,50,28,9.0,6.0,50.0,4.27,7,2981.56,Green,No action — include in standard monthly health review.,2024-12-31
+A-ffc04f,Company_307,Pro,EdTech,US,247,2024-12-09,22,86,37,12.0,12.0,0.0,7.47,7,3224.9651162790697,Green,No action — include in standard monthly health review.,2024-12-31
+A-cc102e,Company_443,Enterprise,HealthTech,US,247,2024-12-28,3,43,26,6.0,3.0,100.0,9.9,5,2827.0697674418607,Green,No action — include in standard monthly health review.,2024-12-31
+A-82d8a6,Company_444,Basic,Cybersecurity,UK,245,2024-12-17,14,70,32,10.0,11.0,-9.1,5.75,9,2836.2571428571428,Green,No action — include in standard monthly health review.,2024-12-31
+A-781cc0,Company_499,Pro,EdTech,US,228,2024-12-30,1,87,31,14.0,17.0,-17.6,4.86,7,3103.5402298850577,Green,No action — include in standard monthly health review.,2024-12-31
+A-22f2df,Company_106,Basic,DevTools,US,209,2024-12-09,22,42,25,6.0,3.0,100.0,3.96,5,2836.3571428571427,Green,No action — include in standard monthly health review.,2024-12-31
+A-089363,Company_387,Basic,FinTech,AU,209,2024-12-05,26,61,30,7.0,5.0,40.0,5.25,9,3221.1639344262294,Green,No action — include in standard monthly health review.,2024-12-31
+A-ccb686,Company_491,Basic,DevTools,US,209,2024-12-28,3,70,35,16.0,8.0,100.0,6.38,8,2912.114285714286,Green,No action — include in standard monthly health review.,2024-12-31
+A-ccabf0,Company_471,Pro,HealthTech,IN,199,2024-12-30,1,50,31,8.0,6.0,33.3,5.73,8,3381.76,Green,No action — include in standard monthly health review.,2024-12-31
+A-751bd4,Company_408,Pro,Cybersecurity,UK,190,2024-12-18,13,10,9,3.0,1.0,200.0,0.0,0,3262.9,Green,No action — include in standard monthly health review.,2024-12-31
+A-6c093d,Company_12,Basic,DevTools,US,171,2024-12-30,1,64,30,9.0,8.0,12.5,4.48,10,3394.921875,Green,No action — include in standard monthly health review.,2024-12-31
+A-92a333,Company_116,Enterprise,FinTech,US,171,2024-12-20,11,36,22,7.0,5.0,40.0,8.24,2,2879.027777777778,Green,No action — include in standard monthly health review.,2024-12-31
+A-4437e4,Company_192,Enterprise,Cybersecurity,US,171,2024-12-10,21,83,37,7.0,9.0,-22.2,5.33,8,3135.7951807228915,Green,No action — include in standard monthly health review.,2024-12-31
+A-ef84cf,Company_274,Enterprise,EdTech,US,152,2024-12-31,0,28,21,4.0,4.0,0.0,3.56,3,3586.4285714285716,Green,No action — include in standard monthly health review.,2024-12-31
+A-bc87bc,Company_456,Pro,FinTech,US,152,2024-12-21,10,36,24,5.0,2.0,150.0,3.55,3,3754.4444444444443,Green,No action — include in standard monthly health review.,2024-12-31
+A-ced9aa,Company_310,Enterprise,DevTools,US,147,2024-12-06,25,55,33,5.0,6.0,-16.7,7.34,5,3035.818181818182,Green,No action — include in standard monthly health review.,2024-12-31
+A-354f12,Company_201,Pro,FinTech,US,133,2024-12-16,15,15,14,7.0,0.0,100.0,1.9,1,3234.0,Green,No action — include in standard monthly health review.,2024-12-31
+A-3c1a3f,Company_224,Pro,DevTools,UK,133,2024-12-20,11,51,31,6.0,7.0,-14.3,4.43,5,3379.235294117647,Green,No action — include in standard monthly health review.,2024-12-31
+A-0f7d77,Company_457,Pro,FinTech,IN,133,2024-12-30,1,30,23,6.0,1.0,500.0,6.38,1,3131.1,Green,No action — include in standard monthly health review.,2024-12-31
+A-5a92e7,Company_413,Pro,HealthTech,US,114,2024-12-24,7,85,37,12.0,12.0,0.0,8.59,8,3251.0235294117647,Green,No action — include in standard monthly health review.,2024-12-31
+A-0a282f,Company_2,Basic,DevTools,US,98,2024-12-22,9,83,34,11.0,10.0,10.0,5.85,5,3026.626506024096,Green,No action — include in standard monthly health review.,2024-12-31
+A-f446b6,Company_36,Pro,DevTools,DE,95,2024-12-14,17,39,27,5.0,4.0,25.0,8.24,3,3269.6153846153848,Green,No action — include in standard monthly health review.,2024-12-31
+A-241e75,Company_242,Enterprise,EdTech,US,95,2024-12-13,18,28,17,4.0,2.0,100.0,7.52,2,3580.6071428571427,Green,No action — include in standard monthly health review.,2024-12-31
+A-f51f16,Company_282,Enterprise,HealthTech,US,38,2024-12-08,23,37,25,4.0,4.0,0.0,7.29,3,3948.4594594594596,Green,No action — include in standard monthly health review.,2024-12-31

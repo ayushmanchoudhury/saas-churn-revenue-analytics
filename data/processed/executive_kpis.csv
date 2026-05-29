@@ -1,0 +1,18 @@
+metric,value,period,category
+Ending MRR,"$732,798",2024-12,Revenue
+Starting MRR,"$750,055",2024-12,Revenue
+New MRR,"$71,623",2024-12,Revenue
+Expansion MRR,"$246,758",2024-12,Revenue
+Contraction MRR,"$226,247",2024-12,Revenue
+Churn MRR,"$109,391",2024-12,Revenue
+Net New MRR,"$-17,257",2024-12,Revenue
+Net Revenue Retention,88.2%,2024-12,Retention
+Gross Revenue Retention,55.2%,2024-12,Retention
+Avg NRR (all months),89.3%,All Time,Retention
+Active Accounts,390,Current,Customers
+Account Churn Rate,22.0%,All Time,Customers
+Total Churn Events,600,All Time,Customers
+Healthy Customers,91,Current,Health
+Neutral Customers,169,Current,Health
+At-Risk Customers,117,Current,Health
+Critical Customers,13,Current,Health
